@@ -1,0 +1,2 @@
+# Ignore raw numeric JSON files
+**/[0-9]*.json
