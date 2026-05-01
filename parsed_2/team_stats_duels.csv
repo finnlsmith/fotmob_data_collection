@@ -1,0 +1,1357 @@
+match_id,match_date,match_round,home_team,home_team_id,away_team,away_team_id,stat,home,away
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Duels won,63,52
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Ground duels won,34 (50%),34 (50%)
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Aerial duels won,29 (62%),18 (38%)
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Successful dribbles,8 (47%),8 (42%)
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Duels won,40,43
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Ground duels won,30 (57%),23 (43%)
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Aerial duels won,10 (33%),20 (67%)
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Successful dribbles,9 (60%),2 (20%)
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Duels won,51,44
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Ground duels won,37 (52%),34 (48%)
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Aerial duels won,14 (58%),10 (42%)
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Successful dribbles,4 (36%),5 (38%)
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Duels won,53,48
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Ground duels won,33 (51%),32 (49%)
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Aerial duels won,20 (56%),16 (44%)
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Successful dribbles,9 (60%),7 (50%)
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Duels won,42,46
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Ground duels won,24 (47%),27 (53%)
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Aerial duels won,18 (49%),19 (51%)
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Successful dribbles,1 (14%),7 (47%)
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Duels won,47,45
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Ground duels won,30 (53%),27 (47%)
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Aerial duels won,17 (49%),18 (51%)
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Successful dribbles,11 (79%),7 (70%)
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Duels won,42,55
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Ground duels won,37 (45%),45 (55%)
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Aerial duels won,5 (33%),10 (67%)
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Successful dribbles,5 (56%),14 (56%)
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Duels won,52,47
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Ground duels won,35 (53%),31 (47%)
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Aerial duels won,17 (52%),16 (48%)
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Successful dribbles,12 (50%),5 (71%)
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Duels won,70,53
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Ground duels won,47 (56%),37 (44%)
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Aerial duels won,23 (59%),16 (41%)
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Successful dribbles,9 (69%),9 (36%)
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Duels won,45,47
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Ground duels won,27 (49%),28 (51%)
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Aerial duels won,18 (49%),19 (51%)
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Successful dribbles,6 (40%),6 (33%)
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Duels won,45,64
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Ground duels won,37 (49%),39 (51%)
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Aerial duels won,8 (24%),25 (76%)
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Successful dribbles,10 (45%),5 (63%)
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Duels won,47,34
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Ground duels won,34 (53%),30 (47%)
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Aerial duels won,13 (76%),4 (24%)
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Successful dribbles,12 (50%),4 (36%)
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Duels won,62,52
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Ground duels won,45 (59%),31 (41%)
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Aerial duels won,17 (45%),21 (55%)
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Successful dribbles,8 (53%),8 (33%)
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Duels won,45,48
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Ground duels won,30 (51%),29 (49%)
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Aerial duels won,15 (44%),19 (56%)
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Successful dribbles,3 (27%),2 (22%)
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Duels won,49,45
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Ground duels won,33 (54%),28 (46%)
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Aerial duels won,16 (48%),17 (52%)
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Successful dribbles,3 (43%),6 (33%)
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Duels won,70,47
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Ground duels won,39 (56%),31 (44%)
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Aerial duels won,31 (66%),16 (34%)
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Successful dribbles,9 (56%),8 (62%)
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Duels won,41,53
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Ground duels won,21 (41%),30 (59%)
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Aerial duels won,20 (47%),23 (53%)
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Successful dribbles,2 (15%),2 (29%)
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Duels won,51,47
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Ground duels won,39 (50%),39 (50%)
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Aerial duels won,12 (60%),8 (40%)
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Successful dribbles,7 (47%),8 (35%)
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Duels won,51,51
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Ground duels won,35 (51%),33 (49%)
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Aerial duels won,16 (47%),18 (53%)
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Successful dribbles,8 (47%),5 (63%)
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Duels won,39,45
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Ground duels won,25 (45%),30 (55%)
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Aerial duels won,14 (48%),15 (52%)
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Successful dribbles,5 (33%),4 (50%)
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Duels won,37,48
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Ground duels won,31 (44%),39 (56%)
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Aerial duels won,6 (40%),9 (60%)
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Successful dribbles,7 (47%),6 (75%)
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Duels won,47,58
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Ground duels won,38 (46%),44 (54%)
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Aerial duels won,9 (39%),14 (61%)
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Successful dribbles,8 (57%),14 (61%)
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Duels won,60,56
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Ground duels won,43 (50%),43 (50%)
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Aerial duels won,17 (57%),13 (43%)
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Successful dribbles,8 (42%),3 (20%)
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Duels won,47,37
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Ground duels won,39 (61%),25 (39%)
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Aerial duels won,8 (40%),12 (60%)
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Successful dribbles,7 (58%),5 (38%)
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Duels won,38,32
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Ground duels won,28 (55%),23 (45%)
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Aerial duels won,10 (53%),9 (47%)
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Successful dribbles,7 (50%),3 (38%)
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Duels won,50,53
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Ground duels won,29 (48%),31 (52%)
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Aerial duels won,21 (49%),22 (51%)
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Successful dribbles,5 (45%),3 (60%)
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Duels won,43,47
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Ground duels won,31 (46%),37 (54%)
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Aerial duels won,12 (55%),10 (45%)
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Successful dribbles,6 (40%),8 (42%)
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Duels won,65,49
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Ground duels won,41 (60%),27 (40%)
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Aerial duels won,24 (52%),22 (48%)
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Successful dribbles,4 (57%),8 (36%)
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Duels won,56,69
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Ground duels won,39 (42%),53 (58%)
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Aerial duels won,17 (52%),16 (48%)
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Successful dribbles,10 (37%),8 (50%)
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Duels won,47,63
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Ground duels won,35 (47%),39 (53%)
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Aerial duels won,12 (33%),24 (67%)
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Successful dribbles,3 (27%),8 (40%)
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Duels won,51,55
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Ground duels won,34 (43%),46 (58%)
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Aerial duels won,17 (65%),9 (35%)
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Successful dribbles,6 (43%),10 (53%)
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Duels won,44,32
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Ground duels won,35 (60%),23 (40%)
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Aerial duels won,9 (50%),9 (50%)
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Successful dribbles,11 (52%),5 (42%)
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Duels won,44,46
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Ground duels won,37 (54%),32 (46%)
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Aerial duels won,7 (33%),14 (67%)
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Successful dribbles,11 (55%),4 (40%)
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Duels won,41,57
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Ground duels won,25 (45%),30 (55%)
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Aerial duels won,16 (37%),27 (63%)
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Successful dribbles,2 (25%),12 (60%)
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Duels won,33,53
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Ground duels won,19 (37%),32 (63%)
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Aerial duels won,14 (40%),21 (60%)
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Successful dribbles,2 (20%),11 (61%)
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Duels won,66,51
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Ground duels won,46 (58%),34 (43%)
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Aerial duels won,20 (54%),17 (46%)
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Successful dribbles,8 (62%),2 (13%)
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Duels won,59,60
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Ground duels won,45 (53%),40 (47%)
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Aerial duels won,14 (41%),20 (59%)
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Successful dribbles,6 (40%),4 (25%)
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Duels won,45,48
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Ground duels won,27 (42%),37 (58%)
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Aerial duels won,18 (62%),11 (38%)
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Successful dribbles,7 (32%),6 (43%)
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Duels won,53,46
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Ground duels won,31 (48%),33 (52%)
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Aerial duels won,22 (63%),13 (37%)
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Successful dribbles,5 (36%),8 (53%)
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Duels won,47,48
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Ground duels won,25 (42%),35 (58%)
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Aerial duels won,22 (63%),13 (37%)
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Successful dribbles,6 (40%),11 (65%)
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Duels won,47,54
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Ground duels won,28 (42%),38 (58%)
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Aerial duels won,19 (54%),16 (46%)
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Successful dribbles,6 (35%),12 (63%)
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Duels won,51,51
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Ground duels won,36 (51%),34 (49%)
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Aerial duels won,15 (47%),17 (53%)
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Successful dribbles,6 (55%),10 (56%)
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Duels won,57,61
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Ground duels won,44 (47%),49 (53%)
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Aerial duels won,13 (52%),12 (48%)
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Successful dribbles,6 (38%),13 (45%)
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Duels won,45,36
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Ground duels won,31 (55%),25 (45%)
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Aerial duels won,14 (56%),11 (44%)
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Successful dribbles,11 (65%),4 (40%)
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Duels won,54,36
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Ground duels won,39 (60%),26 (40%)
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Aerial duels won,15 (60%),10 (40%)
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Successful dribbles,8 (67%),4 (31%)
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Duels won,57,56
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Ground duels won,37 (47%),41 (53%)
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Aerial duels won,20 (57%),15 (43%)
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Successful dribbles,10 (59%),12 (63%)
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Duels won,51,53
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Ground duels won,39 (51%),37 (49%)
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Aerial duels won,12 (43%),16 (57%)
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Successful dribbles,5 (38%),8 (44%)
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Duels won,47,40
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Ground duels won,33 (59%),23 (41%)
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Aerial duels won,14 (45%),17 (55%)
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Successful dribbles,5 (100%),0 (0%)
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Duels won,46,70
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Ground duels won,28 (41%),41 (59%)
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Aerial duels won,18 (38%),29 (62%)
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Successful dribbles,14 (67%),5 (83%)
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Duels won,75,57
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Ground duels won,46 (54%),39 (46%)
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Aerial duels won,29 (62%),18 (38%)
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Successful dribbles,9 (53%),8 (38%)
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Duels won,38,46
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Ground duels won,24 (39%),37 (61%)
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Aerial duels won,14 (61%),9 (39%)
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Successful dribbles,5 (42%),11 (65%)
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Duels won,52,51
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Ground duels won,30 (48%),32 (52%)
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Aerial duels won,22 (54%),19 (46%)
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Successful dribbles,6 (43%),2 (20%)
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Duels won,54,48
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Ground duels won,46 (55%),37 (45%)
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Aerial duels won,8 (42%),11 (58%)
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Successful dribbles,10 (45%),7 (39%)
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Duels won,48,45
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Ground duels won,36 (61%),23 (39%)
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Aerial duels won,12 (35%),22 (65%)
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Successful dribbles,6 (86%),6 (32%)
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Duels won,52,50
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Ground duels won,31 (53%),27 (47%)
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Aerial duels won,21 (48%),23 (52%)
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Successful dribbles,4 (40%),4 (40%)
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Duels won,65,63
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Ground duels won,47 (52%),44 (48%)
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Aerial duels won,18 (49%),19 (51%)
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Successful dribbles,8 (47%),11 (44%)
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Duels won,39,40
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Ground duels won,28 (53%),25 (47%)
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Aerial duels won,11 (42%),15 (58%)
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Successful dribbles,14 (64%),1 (20%)
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Duels won,49,54
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Ground duels won,23 (42%),32 (58%)
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Aerial duels won,26 (54%),22 (46%)
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Successful dribbles,3 (50%),11 (65%)
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Duels won,46,40
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Ground duels won,31 (53%),27 (47%)
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Aerial duels won,15 (54%),13 (46%)
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Successful dribbles,9 (56%),7 (58%)
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Duels won,56,64
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Ground duels won,38 (44%),48 (56%)
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Aerial duels won,18 (53%),16 (47%)
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Successful dribbles,11 (44%),8 (50%)
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Duels won,40,33
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Ground duels won,29 (52%),27 (48%)
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Aerial duels won,11 (65%),6 (35%)
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Successful dribbles,10 (59%),9 (75%)
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Duels won,54,45
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Ground duels won,42 (56%),33 (44%)
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Aerial duels won,12 (50%),12 (50%)
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Successful dribbles,5 (38%),3 (21%)
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Duels won,56,44
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Ground duels won,36 (49%),37 (51%)
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Aerial duels won,20 (74%),7 (26%)
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Successful dribbles,6 (30%),2 (22%)
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Duels won,31,51
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Ground duels won,23 (40%),34 (60%)
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Aerial duels won,8 (32%),17 (68%)
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Successful dribbles,2 (22%),10 (53%)
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Duels won,41,32
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Ground duels won,34 (57%),26 (43%)
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Aerial duels won,7 (54%),6 (46%)
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Successful dribbles,6 (43%),2 (11%)
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Duels won,62,73
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Ground duels won,38 (45%),46 (55%)
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Aerial duels won,24 (47%),27 (53%)
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Successful dribbles,6 (30%),2 (17%)
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Duels won,48,44
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Ground duels won,34 (50%),34 (50%)
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Aerial duels won,14 (58%),10 (42%)
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Successful dribbles,3 (30%),10 (59%)
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Duels won,48,61
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Ground duels won,34 (45%),41 (55%)
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Aerial duels won,14 (41%),20 (59%)
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Successful dribbles,7 (30%),11 (55%)
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Duels won,47,54
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Ground duels won,35 (46%),41 (54%)
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Aerial duels won,12 (48%),13 (52%)
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Successful dribbles,5 (42%),13 (72%)
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Duels won,56,52
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Ground duels won,41 (51%),40 (49%)
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Aerial duels won,15 (56%),12 (44%)
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Successful dribbles,6 (43%),8 (29%)
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Duels won,57,49
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Ground duels won,41 (53%),36 (47%)
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Aerial duels won,16 (55%),13 (45%)
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Successful dribbles,11 (65%),10 (42%)
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Duels won,40,54
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Ground duels won,22 (43%),29 (57%)
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Aerial duels won,18 (42%),25 (58%)
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Successful dribbles,2 (22%),6 (50%)
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Duels won,73,53
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Ground duels won,41 (57%),31 (43%)
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Aerial duels won,32 (59%),22 (41%)
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Successful dribbles,4 (25%),6 (46%)
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Duels won,38,52
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Ground duels won,30 (50%),30 (50%)
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Aerial duels won,8 (27%),22 (73%)
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Successful dribbles,6 (60%),10 (71%)
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Duels won,51,45
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Ground duels won,30 (53%),27 (47%)
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Aerial duels won,21 (54%),18 (46%)
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Successful dribbles,4 (36%),4 (50%)
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Duels won,60,49
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Ground duels won,43 (58%),31 (42%)
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Aerial duels won,17 (49%),18 (51%)
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Successful dribbles,15 (65%),5 (33%)
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Duels won,47,53
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Ground duels won,42 (51%),40 (49%)
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Aerial duels won,5 (28%),13 (72%)
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Successful dribbles,8 (47%),12 (60%)
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Duels won,60,60
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Ground duels won,33 (56%),26 (44%)
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Aerial duels won,27 (44%),34 (56%)
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Successful dribbles,8 (47%),7 (44%)
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Duels won,48,55
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Ground duels won,37 (47%),41 (53%)
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Aerial duels won,11 (44%),14 (56%)
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Successful dribbles,5 (28%),7 (39%)
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Duels won,43,62
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Ground duels won,28 (52%),26 (48%)
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Aerial duels won,15 (29%),36 (71%)
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Successful dribbles,2 (22%),6 (33%)
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Duels won,40,58
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Ground duels won,23 (38%),37 (62%)
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Aerial duels won,17 (45%),21 (55%)
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Successful dribbles,7 (44%),2 (25%)
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Duels won,48,42
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Ground duels won,27 (51%),26 (49%)
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Aerial duels won,21 (57%),16 (43%)
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Successful dribbles,5 (45%),4 (67%)
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Duels won,42,41
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Ground duels won,39 (58%),28 (42%)
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Aerial duels won,3 (19%),13 (81%)
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Successful dribbles,6 (46%),6 (35%)
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Duels won,59,63
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Ground duels won,32 (46%),37 (54%)
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Aerial duels won,27 (51%),26 (49%)
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Successful dribbles,7 (35%),9 (53%)
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Duels won,40,48
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Ground duels won,30 (49%),31 (51%)
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Aerial duels won,10 (37%),17 (63%)
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Successful dribbles,9 (60%),4 (57%)
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Duels won,54,48
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Ground duels won,35 (49%),37 (51%)
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Aerial duels won,19 (63%),11 (37%)
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Successful dribbles,8 (38%),8 (50%)
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Duels won,52,57
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Ground duels won,37 (54%),31 (46%)
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Aerial duels won,15 (37%),26 (63%)
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Successful dribbles,5 (50%),6 (35%)
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Duels won,61,57
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Ground duels won,46 (54%),39 (46%)
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Aerial duels won,15 (45%),18 (55%)
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Successful dribbles,13 (59%),17 (74%)
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Duels won,52,46
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Ground duels won,38 (52%),35 (48%)
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Aerial duels won,14 (56%),11 (44%)
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Successful dribbles,6 (40%),5 (42%)
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Duels won,49,52
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Ground duels won,28 (45%),34 (55%)
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Aerial duels won,21 (54%),18 (46%)
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Successful dribbles,7 (47%),3 (33%)
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Duels won,49,43
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Ground duels won,39 (54%),33 (46%)
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Aerial duels won,10 (50%),10 (50%)
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Successful dribbles,9 (75%),11 (46%)
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Duels won,49,47
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Ground duels won,31 (50%),31 (50%)
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Aerial duels won,18 (53%),16 (47%)
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Successful dribbles,6 (43%),5 (45%)
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Duels won,42,53
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Ground duels won,26 (48%),28 (52%)
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Aerial duels won,16 (39%),25 (61%)
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Successful dribbles,2 (22%),6 (46%)
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Duels won,40,46
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Ground duels won,26 (46%),31 (54%)
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Aerial duels won,14 (48%),15 (52%)
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Successful dribbles,7 (47%),2 (40%)
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Duels won,42,36
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Ground duels won,32 (52%),30 (48%)
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Aerial duels won,10 (63%),6 (38%)
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Successful dribbles,9 (64%),6 (60%)
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Duels won,42,42
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Ground duels won,34 (49%),35 (51%)
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Aerial duels won,8 (53%),7 (47%)
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Successful dribbles,13 (48%),4 (44%)
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Duels won,45,59
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Ground duels won,28 (48%),30 (52%)
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Aerial duels won,17 (37%),29 (63%)
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Successful dribbles,5 (45%),8 (42%)
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Duels won,52,50
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Ground duels won,33 (52%),30 (48%)
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Aerial duels won,19 (49%),20 (51%)
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Successful dribbles,7 (39%),6 (43%)
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Duels won,69,64
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Ground duels won,50 (54%),42 (46%)
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Aerial duels won,19 (46%),22 (54%)
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Successful dribbles,9 (50%),8 (30%)
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Duels won,41,31
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Ground duels won,36 (64%),20 (36%)
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Aerial duels won,5 (31%),11 (69%)
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Successful dribbles,7 (70%),7 (47%)
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Duels won,54,47
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Ground duels won,46 (56%),36 (44%)
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Aerial duels won,8 (42%),11 (58%)
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Successful dribbles,7 (54%),13 (48%)
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Duels won,53,39
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Ground duels won,34 (58%),25 (42%)
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Aerial duels won,19 (58%),14 (42%)
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Successful dribbles,6 (55%),7 (64%)
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Duels won,38,35
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Ground duels won,31 (54%),26 (46%)
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Aerial duels won,7 (44%),9 (56%)
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Successful dribbles,9 (56%),4 (57%)
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Duels won,58,49
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Ground duels won,37 (56%),29 (44%)
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Aerial duels won,21 (51%),20 (49%)
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Successful dribbles,5 (45%),4 (33%)
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Duels won,50,49
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Ground duels won,33 (47%),37 (53%)
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Aerial duels won,17 (59%),12 (41%)
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Successful dribbles,6 (32%),9 (47%)
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Duels won,49,31
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Ground duels won,41 (61%),26 (39%)
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Aerial duels won,8 (62%),5 (38%)
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Successful dribbles,9 (69%),4 (33%)
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Duels won,58,49
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Ground duels won,45 (60%),30 (40%)
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Aerial duels won,13 (41%),19 (59%)
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Successful dribbles,7 (41%),5 (22%)
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Duels won,50,60
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Ground duels won,29 (50%),29 (50%)
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Aerial duels won,21 (40%),31 (60%)
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Successful dribbles,2 (29%),8 (47%)
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Duels won,59,52
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Ground duels won,45 (57%),34 (43%)
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Aerial duels won,14 (44%),18 (56%)
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Successful dribbles,12 (55%),3 (23%)
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Duels won,41,54
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Ground duels won,32 (49%),33 (51%)
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Aerial duels won,9 (30%),21 (70%)
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Successful dribbles,6 (33%),3 (30%)
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Duels won,45,42
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Ground duels won,36 (55%),30 (45%)
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Aerial duels won,9 (43%),12 (57%)
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Successful dribbles,9 (56%),8 (62%)
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Duels won,58,49
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Ground duels won,43 (55%),35 (45%)
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Aerial duels won,15 (52%),14 (48%)
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Successful dribbles,5 (29%),4 (33%)
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Duels won,55,48
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Ground duels won,41 (51%),39 (49%)
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Aerial duels won,14 (61%),9 (39%)
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Successful dribbles,10 (50%),9 (43%)
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Duels won,39,52
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Ground duels won,25 (41%),36 (59%)
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Aerial duels won,14 (47%),16 (53%)
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Successful dribbles,1 (14%),9 (56%)
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Duels won,36,43
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Ground duels won,24 (45%),29 (55%)
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Aerial duels won,12 (46%),14 (54%)
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Successful dribbles,2 (14%),3 (50%)
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Duels won,62,61
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Ground duels won,51 (53%),46 (47%)
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Aerial duels won,11 (42%),15 (58%)
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Successful dribbles,9 (41%),12 (50%)
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Duels won,53,56
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Ground duels won,36 (45%),44 (55%)
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Aerial duels won,17 (59%),12 (41%)
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Successful dribbles,14 (44%),7 (39%)
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Duels won,45,49
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Ground duels won,26 (55%),21 (45%)
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Aerial duels won,19 (40%),28 (60%)
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Successful dribbles,4 (50%),4 (44%)
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Duels won,45,45
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Ground duels won,29 (46%),34 (54%)
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Aerial duels won,16 (59%),11 (41%)
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Successful dribbles,4 (44%),9 (43%)
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Duels won,48,52
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Ground duels won,36 (48%),39 (52%)
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Aerial duels won,12 (48%),13 (52%)
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Successful dribbles,7 (54%),7 (41%)
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Duels won,59,55
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Ground duels won,42 (50%),42 (50%)
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Aerial duels won,17 (57%),13 (43%)
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Successful dribbles,7 (44%),7 (44%)
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Duels won,52,51
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Ground duels won,22 (39%),35 (61%)
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Aerial duels won,30 (65%),16 (35%)
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Successful dribbles,7 (41%),2 (25%)
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Duels won,58,44
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Ground duels won,29 (48%),32 (52%)
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Aerial duels won,29 (71%),12 (29%)
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Successful dribbles,5 (31%),5 (42%)
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Duels won,53,61
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Ground duels won,30 (47%),34 (53%)
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Aerial duels won,23 (46%),27 (54%)
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Successful dribbles,2 (25%),5 (38%)
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Duels won,46,41
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Ground duels won,29 (56%),23 (44%)
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Aerial duels won,17 (49%),18 (51%)
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Successful dribbles,4 (33%),5 (33%)
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Duels won,44,64
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Ground duels won,24 (34%),46 (66%)
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Aerial duels won,20 (53%),18 (47%)
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Successful dribbles,7 (35%),4 (57%)
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Duels won,62,48
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Ground duels won,49 (58%),35 (42%)
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Aerial duels won,13 (50%),13 (50%)
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Successful dribbles,17 (61%),6 (38%)
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Duels won,56,50
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Ground duels won,35 (50%),35 (50%)
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Aerial duels won,21 (58%),15 (42%)
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Successful dribbles,9 (39%),3 (33%)
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Duels won,49,61
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Ground duels won,25 (36%),44 (64%)
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Aerial duels won,24 (59%),17 (41%)
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Successful dribbles,7 (37%),5 (50%)
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Duels won,41,44
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Ground duels won,31 (53%),28 (47%)
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Aerial duels won,10 (38%),16 (62%)
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Successful dribbles,5 (56%),6 (46%)
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Duels won,56,58
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Ground duels won,36 (51%),34 (49%)
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Aerial duels won,20 (45%),24 (55%)
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Successful dribbles,8 (53%),2 (18%)
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Duels won,57,51
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Ground duels won,41 (57%),31 (43%)
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Aerial duels won,16 (44%),20 (56%)
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Successful dribbles,7 (44%),5 (28%)
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Duels won,54,56
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Ground duels won,45 (49%),46 (51%)
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Aerial duels won,9 (47%),10 (53%)
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Successful dribbles,13 (59%),13 (62%)
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Duels won,43,55
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Ground duels won,24 (47%),27 (53%)
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Aerial duels won,19 (40%),28 (60%)
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Successful dribbles,3 (38%),1 (20%)
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Duels won,39,47
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Ground duels won,33 (50%),33 (50%)
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Aerial duels won,6 (30%),14 (70%)
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Successful dribbles,8 (67%),8 (44%)
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Duels won,51,51
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Ground duels won,37 (53%),33 (47%)
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Aerial duels won,14 (44%),18 (56%)
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Successful dribbles,4 (33%),8 (53%)
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Duels won,39,44
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Ground duels won,21 (44%),27 (56%)
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Aerial duels won,18 (51%),17 (49%)
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Successful dribbles,5 (38%),3 (33%)
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Duels won,47,64
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Ground duels won,36 (48%),39 (52%)
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Aerial duels won,11 (31%),25 (69%)
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Successful dribbles,9 (64%),11 (61%)
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Duels won,63,46
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Ground duels won,38 (54%),32 (46%)
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Aerial duels won,25 (64%),14 (36%)
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Successful dribbles,9 (64%),10 (50%)
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Duels won,55,55
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Ground duels won,38 (49%),40 (51%)
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Aerial duels won,17 (53%),15 (47%)
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Successful dribbles,8 (62%),4 (33%)
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Duels won,54,61
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Ground duels won,37 (49%),38 (51%)
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Aerial duels won,17 (43%),23 (58%)
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Successful dribbles,7 (41%),7 (37%)
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Duels won,40,48
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Ground duels won,33 (48%),36 (52%)
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Aerial duels won,7 (37%),12 (63%)
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Successful dribbles,10 (59%),6 (46%)
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Duels won,40,51
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Ground duels won,26 (40%),39 (60%)
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Aerial duels won,14 (54%),12 (46%)
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Successful dribbles,6 (46%),13 (68%)
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Duels won,53,72
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Ground duels won,32 (40%),48 (60%)
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Aerial duels won,21 (47%),24 (53%)
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Successful dribbles,3 (21%),8 (73%)
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Duels won,44,38
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Ground duels won,28 (47%),31 (53%)
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Aerial duels won,16 (70%),7 (30%)
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Successful dribbles,9 (47%),6 (38%)
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Duels won,43,55
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Ground duels won,26 (42%),36 (58%)
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Aerial duels won,17 (47%),19 (53%)
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Successful dribbles,5 (42%),6 (55%)
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Duels won,40,42
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Ground duels won,29 (48%),32 (52%)
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Aerial duels won,11 (52%),10 (48%)
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Successful dribbles,11 (50%),3 (33%)
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Duels won,54,34
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Ground duels won,38 (60%),25 (40%)
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Aerial duels won,16 (64%),9 (36%)
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Successful dribbles,9 (53%),4 (40%)
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Duels won,50,58
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Ground duels won,34 (46%),40 (54%)
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Aerial duels won,16 (47%),18 (53%)
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Successful dribbles,8 (42%),8 (50%)
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Duels won,71,63
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Ground duels won,51 (55%),41 (45%)
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Aerial duels won,20 (48%),22 (52%)
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Successful dribbles,13 (72%),10 (50%)
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Duels won,51,33
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Ground duels won,30 (63%),18 (38%)
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Aerial duels won,21 (58%),15 (42%)
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Successful dribbles,10 (67%),4 (57%)
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Duels won,53,57
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Ground duels won,22 (42%),31 (58%)
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Aerial duels won,31 (54%),26 (46%)
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Successful dribbles,4 (27%),8 (62%)
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Duels won,40,52
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Ground duels won,26 (43%),34 (57%)
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Aerial duels won,14 (44%),18 (56%)
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Successful dribbles,6 (35%),4 (50%)
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Duels won,45,55
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Ground duels won,33 (45%),41 (55%)
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Aerial duels won,12 (46%),14 (54%)
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Successful dribbles,7 (37%),6 (46%)
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Duels won,45,53
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Ground duels won,32 (46%),37 (54%)
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Aerial duels won,13 (45%),16 (55%)
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Successful dribbles,4 (57%),14 (61%)
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Duels won,70,36
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Ground duels won,52 (65%),28 (35%)
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Aerial duels won,18 (69%),8 (31%)
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Successful dribbles,17 (71%),7 (33%)
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Duels won,57,63
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Ground duels won,33 (47%),37 (53%)
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Aerial duels won,24 (48%),26 (52%)
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Successful dribbles,7 (41%),9 (50%)
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Duels won,48,61
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Ground duels won,35 (41%),51 (59%)
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Aerial duels won,13 (57%),10 (43%)
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Successful dribbles,6 (35%),12 (57%)
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Duels won,54,53
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Ground duels won,27 (51%),26 (49%)
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Aerial duels won,27 (50%),27 (50%)
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Successful dribbles,7 (78%),8 (53%)
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Duels won,45,66
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Ground duels won,36 (43%),47 (57%)
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Aerial duels won,9 (32%),19 (68%)
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Successful dribbles,6 (33%),10 (59%)
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Duels won,54,47
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Ground duels won,38 (59%),26 (41%)
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Aerial duels won,16 (43%),21 (57%)
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Successful dribbles,6 (50%),2 (14%)
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Duels won,45,58
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Ground duels won,34 (43%),45 (57%)
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Aerial duels won,11 (46%),13 (54%)
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Successful dribbles,3 (23%),8 (44%)
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Duels won,59,57
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Ground duels won,38 (51%),37 (49%)
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Aerial duels won,21 (51%),20 (49%)
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Successful dribbles,13 (42%),2 (25%)
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Duels won,57,47
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Ground duels won,35 (57%),26 (43%)
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Aerial duels won,22 (51%),21 (49%)
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Successful dribbles,4 (40%),9 (43%)
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Duels won,55,35
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Ground duels won,38 (68%),18 (32%)
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Aerial duels won,17 (50%),17 (50%)
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Successful dribbles,8 (67%),3 (19%)
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Duels won,58,55
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Ground duels won,31 (49%),32 (51%)
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Aerial duels won,27 (54%),23 (46%)
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Successful dribbles,6 (40%),5 (50%)
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Duels won,37,50
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Ground duels won,29 (39%),46 (61%)
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Aerial duels won,8 (67%),4 (33%)
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Successful dribbles,9 (39%),7 (50%)
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Duels won,48,46
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Ground duels won,31 (50%),31 (50%)
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Aerial duels won,17 (53%),15 (47%)
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Successful dribbles,5 (83%),9 (60%)
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Duels won,31,38
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Ground duels won,22 (51%),21 (49%)
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Aerial duels won,9 (35%),17 (65%)
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Successful dribbles,4 (80%),8 (62%)
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Duels won,53,47
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Ground duels won,37 (57%),28 (43%)
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Aerial duels won,16 (46%),19 (54%)
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Successful dribbles,7 (54%),4 (31%)
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Duels won,46,47
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Ground duels won,36 (55%),29 (45%)
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Aerial duels won,10 (36%),18 (64%)
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Successful dribbles,10 (63%),7 (54%)
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Duels won,52,56
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Ground duels won,31 (43%),41 (57%)
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Aerial duels won,21 (58%),15 (42%)
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Successful dribbles,12 (67%),14 (67%)
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Duels won,69,69
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Ground duels won,37 (49%),38 (51%)
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Aerial duels won,32 (51%),31 (49%)
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Successful dribbles,7 (35%),6 (25%)
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Duels won,51,37
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Ground duels won,40 (59%),28 (41%)
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Aerial duels won,11 (55%),9 (45%)
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Successful dribbles,6 (67%),6 (38%)
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Duels won,48,65
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Ground duels won,28 (45%),34 (55%)
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Aerial duels won,20 (39%),31 (61%)
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Successful dribbles,7 (39%),8 (47%)
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Duels won,66,41
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Ground duels won,45 (66%),23 (34%)
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Aerial duels won,21 (54%),18 (46%)
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Successful dribbles,13 (62%),2 (18%)
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Duels won,45,52
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Ground duels won,32 (48%),34 (52%)
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Aerial duels won,13 (42%),18 (58%)
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Successful dribbles,7 (58%),11 (48%)
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Duels won,46,42
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Ground duels won,34 (54%),29 (46%)
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Aerial duels won,12 (48%),13 (52%)
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Successful dribbles,6 (35%),11 (52%)
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Duels won,46,52
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Ground duels won,26 (51%),25 (49%)
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Aerial duels won,20 (43%),27 (57%)
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Successful dribbles,5 (33%),4 (29%)
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Duels won,61,46
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Ground duels won,44 (60%),29 (40%)
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Aerial duels won,17 (50%),17 (50%)
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Successful dribbles,7 (70%),7 (35%)
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Duels won,38,44
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Ground duels won,31 (47%),35 (53%)
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Aerial duels won,7 (44%),9 (56%)
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Successful dribbles,5 (56%),8 (53%)
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Duels won,48,53
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Ground duels won,31 (47%),35 (53%)
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Aerial duels won,17 (49%),18 (51%)
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Successful dribbles,3 (27%),9 (50%)
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Duels won,51,57
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Ground duels won,29 (46%),34 (54%)
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Aerial duels won,22 (49%),23 (51%)
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Successful dribbles,5 (29%),6 (38%)
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Duels won,66,45
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Ground duels won,40 (57%),30 (43%)
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Aerial duels won,26 (63%),15 (37%)
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Successful dribbles,11 (48%),9 (47%)
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Duels won,46,51
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Ground duels won,31 (53%),28 (47%)
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Aerial duels won,15 (39%),23 (61%)
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Successful dribbles,7 (39%),5 (42%)
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Duels won,53,58
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Ground duels won,27 (43%),36 (57%)
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Aerial duels won,26 (54%),22 (46%)
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Successful dribbles,12 (63%),8 (73%)
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Duels won,48,55
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Ground duels won,38 (49%),39 (51%)
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Aerial duels won,10 (38%),16 (62%)
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Successful dribbles,5 (45%),10 (42%)
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Duels won,58,63
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Ground duels won,45 (54%),38 (46%)
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Aerial duels won,13 (34%),25 (66%)
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Successful dribbles,16 (64%),7 (47%)
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Duels won,47,57
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Ground duels won,33 (41%),48 (59%)
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Aerial duels won,14 (61%),9 (39%)
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Successful dribbles,9 (53%),16 (62%)
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Duels won,58,50
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Ground duels won,46 (59%),32 (41%)
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Aerial duels won,12 (40%),18 (60%)
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Successful dribbles,4 (57%),8 (35%)
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Duels won,48,65
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Ground duels won,31 (41%),44 (59%)
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Aerial duels won,17 (45%),21 (55%)
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Successful dribbles,8 (40%),7 (41%)
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Duels won,49,43
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Ground duels won,39 (51%),37 (49%)
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Aerial duels won,10 (63%),6 (38%)
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Successful dribbles,4 (27%),8 (80%)
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Duels won,59,53
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Ground duels won,40 (50%),40 (50%)
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Aerial duels won,19 (59%),13 (41%)
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Successful dribbles,8 (36%),8 (50%)
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Duels won,73,54
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Ground duels won,44 (59%),30 (41%)
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Aerial duels won,29 (55%),24 (45%)
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Successful dribbles,13 (72%),6 (33%)
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Duels won,37,30
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Ground duels won,24 (53%),21 (47%)
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Aerial duels won,13 (59%),9 (41%)
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Successful dribbles,5 (56%),4 (44%)
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Duels won,54,55
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Ground duels won,31 (44%),39 (56%)
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Aerial duels won,23 (59%),16 (41%)
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Successful dribbles,4 (25%),5 (42%)
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Duels won,57,39
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Ground duels won,47 (57%),36 (43%)
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Aerial duels won,10 (77%),3 (23%)
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Successful dribbles,9 (60%),7 (35%)
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Duels won,62,57
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Ground duels won,42 (51%),40 (49%)
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Aerial duels won,20 (54%),17 (46%)
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Successful dribbles,15 (52%),8 (67%)
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Duels won,51,60
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Ground duels won,31 (48%),33 (52%)
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Aerial duels won,20 (43%),27 (57%)
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Successful dribbles,10 (63%),7 (50%)
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Duels won,54,58
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Ground duels won,39 (46%),45 (54%)
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Aerial duels won,15 (54%),13 (46%)
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Successful dribbles,6 (30%),8 (44%)
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Duels won,50,73
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Ground duels won,31 (35%),57 (65%)
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Aerial duels won,19 (54%),16 (46%)
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Successful dribbles,4 (22%),14 (50%)
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Duels won,33,35
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Ground duels won,27 (47%),30 (53%)
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Aerial duels won,6 (55%),5 (45%)
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Successful dribbles,8 (50%),10 (77%)
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Duels won,42,41
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Ground duels won,25 (52%),23 (48%)
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Aerial duels won,17 (49%),18 (51%)
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Successful dribbles,4 (40%),3 (50%)
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Duels won,42,65
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Ground duels won,33 (43%),43 (57%)
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Aerial duels won,9 (29%),22 (71%)
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Successful dribbles,10 (50%),16 (73%)
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Duels won,36,38
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Ground duels won,25 (47%),28 (53%)
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Aerial duels won,11 (52%),10 (48%)
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Successful dribbles,2 (29%),7 (44%)
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Duels won,69,57
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Ground duels won,38 (54%),33 (46%)
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Aerial duels won,31 (56%),24 (44%)
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Successful dribbles,8 (50%),5 (50%)
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Duels won,52,41
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Ground duels won,33 (52%),31 (48%)
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Aerial duels won,19 (66%),10 (34%)
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Successful dribbles,12 (55%),7 (64%)
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Duels won,59,38
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Ground duels won,45 (60%),30 (40%)
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Aerial duels won,14 (64%),8 (36%)
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Successful dribbles,16 (57%),2 (33%)
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Duels won,53,52
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Ground duels won,30 (48%),33 (52%)
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Aerial duels won,23 (55%),19 (45%)
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Successful dribbles,8 (44%),8 (57%)
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Duels won,66,52
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Ground duels won,39 (56%),31 (44%)
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Aerial duels won,27 (56%),21 (44%)
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Successful dribbles,2 (25%),2 (13%)
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Duels won,47,53
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Ground duels won,31 (48%),34 (52%)
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Aerial duels won,16 (46%),19 (54%)
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Successful dribbles,5 (42%),2 (29%)
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Duels won,61,51
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Ground duels won,39 (56%),31 (44%)
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Aerial duels won,22 (52%),20 (48%)
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Successful dribbles,12 (46%),6 (40%)
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Duels won,45,36
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Ground duels won,33 (58%),24 (42%)
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Aerial duels won,12 (50%),12 (50%)
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Successful dribbles,7 (41%),3 (23%)
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Duels won,46,52
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Ground duels won,24 (49%),25 (51%)
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Aerial duels won,22 (45%),27 (55%)
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Successful dribbles,4 (44%),3 (38%)
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Duels won,52,46
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Ground duels won,32 (48%),34 (52%)
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Aerial duels won,20 (63%),12 (38%)
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Successful dribbles,15 (60%),7 (88%)
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Duels won,46,39
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Ground duels won,37 (54%),32 (46%)
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Aerial duels won,9 (56%),7 (44%)
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Successful dribbles,5 (50%),6 (38%)
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Duels won,46,48
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Ground duels won,29 (49%),30 (51%)
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Aerial duels won,17 (49%),18 (51%)
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Successful dribbles,4 (29%),6 (46%)
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Duels won,59,47
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Ground duels won,32 (58%),23 (42%)
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Aerial duels won,27 (53%),24 (47%)
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Successful dribbles,6 (46%),3 (43%)
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Duels won,69,67
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Ground duels won,49 (54%),41 (46%)
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Aerial duels won,20 (43%),26 (57%)
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Successful dribbles,13 (45%),6 (46%)
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Duels won,37,49
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Ground duels won,26 (46%),30 (54%)
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Aerial duels won,11 (37%),19 (63%)
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Successful dribbles,7 (58%),6 (46%)
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Duels won,37,35
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Ground duels won,31 (54%),26 (46%)
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Aerial duels won,6 (40%),9 (60%)
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Successful dribbles,4 (31%),7 (37%)
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Duels won,41,40
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Ground duels won,27 (49%),28 (51%)
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Aerial duels won,14 (54%),12 (46%)
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Successful dribbles,7 (54%),4 (67%)
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Duels won,57,54
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Ground duels won,34 (47%),38 (53%)
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Aerial duels won,23 (59%),16 (41%)
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Successful dribbles,10 (53%),9 (60%)
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Duels won,46,66
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Ground duels won,37 (43%),50 (57%)
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Aerial duels won,9 (36%),16 (64%)
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Successful dribbles,9 (43%),17 (68%)
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Duels won,63,46
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Ground duels won,34 (52%),31 (48%)
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Aerial duels won,29 (66%),15 (34%)
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Successful dribbles,8 (62%),6 (43%)
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Duels won,73,63
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Ground duels won,42 (51%),40 (49%)
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Aerial duels won,31 (57%),23 (43%)
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Successful dribbles,10 (40%),1 (7%)
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Duels won,33,45
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Ground duels won,21 (40%),32 (60%)
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Aerial duels won,12 (48%),13 (52%)
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Successful dribbles,4 (36%),7 (58%)
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Duels won,41,52
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Ground duels won,31 (41%),44 (59%)
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Aerial duels won,10 (56%),8 (44%)
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Successful dribbles,2 (18%),9 (53%)
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Duels won,66,49
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Ground duels won,48 (59%),33 (41%)
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Aerial duels won,18 (53%),16 (47%)
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Successful dribbles,13 (72%),6 (29%)
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Duels won,60,44
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Ground duels won,45 (66%),23 (34%)
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Aerial duels won,15 (42%),21 (58%)
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Successful dribbles,4 (29%),2 (17%)
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Duels won,49,35
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Ground duels won,34 (67%),17 (33%)
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Aerial duels won,15 (45%),18 (55%)
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Successful dribbles,8 (62%),2 (14%)
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Duels won,50,64
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Ground duels won,36 (48%),39 (52%)
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Aerial duels won,14 (36%),25 (64%)
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Successful dribbles,4 (25%),4 (36%)
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Duels won,46,51
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Ground duels won,29 (44%),37 (56%)
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Aerial duels won,17 (55%),14 (45%)
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Successful dribbles,3 (21%),11 (65%)
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Duels won,47,52
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Ground duels won,29 (46%),34 (54%)
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Aerial duels won,18 (50%),18 (50%)
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Successful dribbles,6 (38%),10 (53%)
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Duels won,46,34
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Ground duels won,31 (53%),27 (47%)
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Aerial duels won,15 (68%),7 (32%)
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Successful dribbles,7 (50%),3 (23%)
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Duels won,50,39
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Ground duels won,36 (55%),29 (45%)
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Aerial duels won,14 (58%),10 (42%)
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Successful dribbles,5 (33%),6 (33%)
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Duels won,63,37
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Ground duels won,43 (72%),17 (28%)
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Aerial duels won,20 (50%),20 (50%)
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Successful dribbles,15 (75%),0 (0%)
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Duels won,41,40
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Ground duels won,26 (51%),25 (49%)
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Aerial duels won,15 (50%),15 (50%)
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Successful dribbles,9 (64%),1 (50%)
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Duels won,51,61
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Ground duels won,46 (51%),44 (49%)
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Aerial duels won,5 (23%),17 (77%)
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Successful dribbles,10 (53%),7 (33%)
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Duels won,60,56
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Ground duels won,43 (52%),40 (48%)
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Aerial duels won,17 (52%),16 (48%)
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Successful dribbles,6 (33%),9 (43%)
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Duels won,40,48
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Ground duels won,23 (47%),26 (53%)
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Aerial duels won,17 (44%),22 (56%)
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Successful dribbles,3 (27%),5 (63%)
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Duels won,46,45
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Ground duels won,29 (50%),29 (50%)
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Aerial duels won,17 (52%),16 (48%)
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Successful dribbles,6 (55%),5 (45%)
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Duels won,53,57
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Ground duels won,31 (44%),40 (56%)
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Aerial duels won,22 (56%),17 (44%)
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Successful dribbles,5 (33%),7 (54%)
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Duels won,44,40
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Ground duels won,33 (49%),35 (51%)
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Aerial duels won,11 (69%),5 (31%)
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Successful dribbles,7 (58%),11 (52%)
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Duels won,48,48
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Ground duels won,34 (53%),30 (47%)
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Aerial duels won,14 (44%),18 (56%)
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Successful dribbles,3 (27%),4 (29%)
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Duels won,63,52
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Ground duels won,45 (58%),33 (42%)
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Aerial duels won,18 (49%),19 (51%)
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Successful dribbles,11 (69%),10 (45%)
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Duels won,49,51
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Ground duels won,41 (57%),31 (43%)
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Aerial duels won,8 (29%),20 (71%)
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Successful dribbles,8 (50%),3 (25%)
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Duels won,47,40
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Ground duels won,38 (53%),34 (47%)
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Aerial duels won,9 (60%),6 (40%)
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Successful dribbles,9 (50%),6 (35%)
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Duels won,59,49
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Ground duels won,36 (52%),33 (48%)
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Aerial duels won,23 (59%),16 (41%)
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Successful dribbles,10 (71%),6 (60%)
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Duels won,43,48
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Ground duels won,34 (47%),38 (53%)
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Aerial duels won,9 (47%),10 (53%)
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Successful dribbles,13 (62%),8 (73%)
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Duels won,39,41
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Ground duels won,27 (47%),30 (53%)
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Aerial duels won,12 (52%),11 (48%)
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Successful dribbles,2 (17%),5 (42%)
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Duels won,35,58
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Ground duels won,28 (43%),37 (57%)
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Aerial duels won,7 (25%),21 (75%)
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Successful dribbles,6 (30%),3 (38%)
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Duels won,46,38
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Ground duels won,32 (60%),21 (40%)
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Aerial duels won,14 (45%),17 (55%)
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Successful dribbles,5 (45%),2 (50%)
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Duels won,51,55
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Ground duels won,23 (42%),32 (58%)
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Aerial duels won,28 (55%),23 (45%)
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Successful dribbles,2 (29%),5 (42%)
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Duels won,58,55
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Ground duels won,30 (46%),35 (54%)
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Aerial duels won,28 (58%),20 (42%)
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Successful dribbles,5 (29%),3 (27%)
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Duels won,44,41
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Ground duels won,36 (51%),34 (49%)
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Aerial duels won,8 (53%),7 (47%)
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Successful dribbles,5 (25%),3 (27%)
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Duels won,60,48
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Ground duels won,37 (51%),35 (49%)
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Aerial duels won,23 (64%),13 (36%)
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Successful dribbles,6 (38%),5 (33%)
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Duels won,42,55
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Ground duels won,32 (49%),33 (51%)
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Aerial duels won,10 (31%),22 (69%)
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Successful dribbles,8 (40%),10 (67%)
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Duels won,48,57
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Ground duels won,36 (48%),39 (52%)
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Aerial duels won,12 (40%),18 (60%)
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Successful dribbles,9 (50%),3 (27%)
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Duels won,33,50
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Ground duels won,23 (38%),38 (62%)
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Aerial duels won,10 (45%),12 (55%)
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Successful dribbles,4 (33%),10 (56%)
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Duels won,61,53
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Ground duels won,38 (50%),38 (50%)
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Aerial duels won,23 (61%),15 (39%)
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Successful dribbles,8 (38%),5 (50%)
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Duels won,46,54
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Ground duels won,25 (47%),28 (53%)
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Aerial duels won,21 (45%),26 (55%)
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Successful dribbles,5 (45%),3 (50%)
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Duels won,43,36
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Ground duels won,32 (56%),25 (44%)
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Aerial duels won,11 (50%),11 (50%)
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Successful dribbles,8 (50%),4 (33%)
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Duels won,52,69
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Ground duels won,28 (38%),46 (62%)
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Aerial duels won,24 (51%),23 (49%)
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Successful dribbles,2 (18%),10 (59%)
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Duels won,61,44
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Ground duels won,34 (55%),28 (45%)
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Aerial duels won,27 (63%),16 (37%)
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Successful dribbles,10 (53%),5 (33%)
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Duels won,61,49
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Ground duels won,48 (59%),33 (41%)
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Aerial duels won,13 (45%),16 (55%)
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Successful dribbles,14 (56%),3 (23%)
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Duels won,48,44
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Ground duels won,31 (48%),34 (52%)
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Aerial duels won,17 (63%),10 (37%)
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Successful dribbles,6 (67%),8 (57%)
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Duels won,41,47
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Ground duels won,27 (47%),31 (53%)
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Aerial duels won,14 (47%),16 (53%)
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Successful dribbles,4 (31%),3 (30%)
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Duels won,49,71
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Ground duels won,37 (42%),51 (58%)
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Aerial duels won,12 (38%),20 (63%)
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Successful dribbles,2 (13%),4 (25%)
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Duels won,63,44
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Ground duels won,36 (52%),33 (48%)
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Aerial duels won,27 (71%),11 (29%)
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Successful dribbles,5 (38%),7 (37%)
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Duels won,65,61
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Ground duels won,40 (47%),45 (53%)
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Aerial duels won,25 (61%),16 (39%)
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Successful dribbles,12 (50%),4 (27%)
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Duels won,48,49
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Ground duels won,37 (53%),33 (47%)
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Aerial duels won,11 (41%),16 (59%)
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Successful dribbles,7 (47%),3 (30%)
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Duels won,48,41
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Ground duels won,31 (50%),31 (50%)
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Aerial duels won,17 (63%),10 (37%)
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Successful dribbles,2 (33%),11 (58%)
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Duels won,52,66
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Ground duels won,36 (49%),37 (51%)
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Aerial duels won,16 (36%),29 (64%)
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Successful dribbles,16 (67%),15 (63%)
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Duels won,55,47
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Ground duels won,32 (49%),33 (51%)
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Aerial duels won,23 (62%),14 (38%)
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Successful dribbles,8 (47%),6 (67%)
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Duels won,32,59
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Ground duels won,23 (35%),43 (65%)
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Aerial duels won,9 (36%),16 (64%)
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Successful dribbles,1 (9%),16 (73%)
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Duels won,46,49
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Ground duels won,35 (53%),31 (47%)
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Aerial duels won,11 (38%),18 (62%)
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Successful dribbles,4 (44%),6 (55%)
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Duels won,57,45
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Ground duels won,33 (51%),32 (49%)
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Aerial duels won,24 (65%),13 (35%)
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Successful dribbles,7 (47%),3 (33%)
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Duels won,48,80
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Ground duels won,32 (37%),54 (63%)
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Aerial duels won,16 (38%),26 (62%)
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Successful dribbles,12 (60%),12 (71%)
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Duels won,48,44
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Ground duels won,44 (60%),29 (40%)
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Aerial duels won,4 (21%),15 (79%)
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Successful dribbles,9 (64%),5 (38%)
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Duels won,57,52
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Ground duels won,30 (52%),28 (48%)
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Aerial duels won,27 (53%),24 (47%)
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Successful dribbles,8 (47%),5 (63%)
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Duels won,29,37
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Ground duels won,22 (42%),31 (58%)
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Aerial duels won,7 (54%),6 (46%)
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Successful dribbles,2 (25%),6 (55%)
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Duels won,58,55
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Ground duels won,40 (53%),35 (47%)
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Aerial duels won,18 (47%),20 (53%)
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Successful dribbles,5 (38%),5 (36%)
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Duels won,49,39
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Ground duels won,39 (59%),27 (41%)
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Aerial duels won,10 (45%),12 (55%)
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Successful dribbles,9 (53%),1 (10%)
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Duels won,41,40
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Ground duels won,25 (48%),27 (52%)
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Aerial duels won,16 (55%),13 (45%)
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Successful dribbles,6 (75%),8 (67%)
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Duels won,62,56
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Ground duels won,38 (55%),31 (45%)
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Aerial duels won,24 (49%),25 (51%)
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Successful dribbles,3 (27%),2 (20%)
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Duels won,46,42
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Ground duels won,30 (46%),35 (54%)
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Aerial duels won,16 (70%),7 (30%)
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Successful dribbles,14 (52%),6 (55%)
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Duels won,60,53
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Ground duels won,38 (54%),33 (46%)
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Aerial duels won,22 (52%),20 (48%)
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Successful dribbles,4 (40%),7 (44%)
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Duels won,60,62
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Ground duels won,37 (47%),41 (53%)
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Aerial duels won,23 (52%),21 (48%)
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Successful dribbles,7 (41%),3 (33%)
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Duels won,52,42
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Ground duels won,44 (59%),31 (41%)
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Aerial duels won,8 (42%),11 (58%)
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Successful dribbles,7 (54%),6 (29%)
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Duels won,56,48
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Ground duels won,35 (53%),31 (47%)
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Aerial duels won,21 (55%),17 (45%)
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Successful dribbles,7 (44%),5 (50%)
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Duels won,48,35
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Ground duels won,28 (53%),25 (47%)
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Aerial duels won,20 (67%),10 (33%)
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Successful dribbles,3 (43%),6 (38%)
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Duels won,45,63
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Ground duels won,25 (38%),41 (62%)
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Aerial duels won,20 (48%),22 (52%)
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Successful dribbles,7 (47%),10 (56%)
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Duels won,41,47
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Ground duels won,25 (45%),31 (55%)
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Aerial duels won,16 (50%),16 (50%)
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Successful dribbles,5 (33%),6 (46%)
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Duels won,61,57
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Ground duels won,23 (44%),29 (56%)
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Aerial duels won,38 (58%),28 (42%)
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Successful dribbles,5 (42%),4 (40%)
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Duels won,49,47
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Ground duels won,35 (47%),39 (53%)
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Aerial duels won,14 (64%),8 (36%)
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Successful dribbles,12 (60%),12 (75%)
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Duels won,40,39
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Ground duels won,27 (47%),31 (53%)
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Aerial duels won,13 (62%),8 (38%)
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Successful dribbles,4 (40%),5 (36%)
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Duels won,42,45
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Ground duels won,28 (47%),32 (53%)
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Aerial duels won,14 (52%),13 (48%)
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Successful dribbles,10 (50%),8 (89%)
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Duels won,40,56
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Ground duels won,27 (40%),40 (60%)
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Aerial duels won,13 (45%),16 (55%)
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Successful dribbles,9 (47%),7 (58%)
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Duels won,41,51
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Ground duels won,34 (51%),33 (49%)
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Aerial duels won,7 (28%),18 (72%)
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Successful dribbles,5 (71%),12 (48%)
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Duels won,42,47
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Ground duels won,29 (51%),28 (49%)
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Aerial duels won,13 (41%),19 (59%)
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Successful dribbles,7 (44%),3 (38%)
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Duels won,45,39
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Ground duels won,31 (55%),25 (45%)
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Aerial duels won,14 (50%),14 (50%)
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Successful dribbles,6 (55%),9 (60%)
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Duels won,36,43
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Ground duels won,28 (46%),33 (54%)
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Aerial duels won,8 (44%),10 (56%)
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Successful dribbles,6 (46%),10 (56%)
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Duels won,49,44
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Ground duels won,36 (55%),30 (45%)
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Aerial duels won,13 (48%),14 (52%)
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Successful dribbles,8 (67%),9 (50%)
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Duels won,49,34
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Ground duels won,30 (59%),21 (41%)
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Aerial duels won,19 (59%),13 (41%)
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Successful dribbles,3 (38%),3 (38%)
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Duels won,68,64
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Ground duels won,29 (56%),23 (44%)
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Aerial duels won,39 (49%),41 (51%)
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Successful dribbles,5 (42%),7 (47%)
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Duels won,53,41
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Ground duels won,36 (56%),28 (44%)
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Aerial duels won,17 (57%),13 (43%)
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Successful dribbles,4 (29%),5 (42%)
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Duels won,72,57
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Ground duels won,44 (53%),39 (47%)
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Aerial duels won,28 (61%),18 (39%)
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Successful dribbles,13 (54%),6 (40%)
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Duels won,51,67
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Ground duels won,36 (48%),39 (52%)
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Aerial duels won,15 (35%),28 (65%)
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Successful dribbles,2 (22%),14 (61%)
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Duels won,56,58
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Ground duels won,43 (52%),39 (48%)
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Aerial duels won,13 (41%),19 (59%)
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Successful dribbles,9 (45%),8 (44%)
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Duels won,46,41
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Ground duels won,30 (56%),24 (44%)
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Aerial duels won,16 (48%),17 (52%)
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Successful dribbles,8 (53%),2 (50%)
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Duels won,45,52
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Ground duels won,33 (43%),43 (57%)
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Aerial duels won,12 (57%),9 (43%)
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Successful dribbles,12 (46%),7 (64%)
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Duels won,45,50
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Ground duels won,42 (51%),41 (49%)
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Aerial duels won,3 (25%),9 (75%)
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Successful dribbles,7 (47%),11 (44%)
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Duels won,49,48
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Ground duels won,33 (52%),30 (48%)
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Aerial duels won,16 (47%),18 (53%)
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Successful dribbles,1 (25%),8 (47%)
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Duels won,34,49
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Ground duels won,26 (43%),35 (57%)
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Aerial duels won,8 (36%),14 (64%)
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Successful dribbles,5 (33%),6 (43%)
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Duels won,62,45
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Ground duels won,38 (54%),32 (46%)
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Aerial duels won,24 (65%),13 (35%)
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Successful dribbles,7 (64%),9 (53%)
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Duels won,43,48
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Ground duels won,28 (42%),38 (58%)
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Aerial duels won,15 (60%),10 (40%)
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Successful dribbles,5 (45%),10 (63%)
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Duels won,50,43
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Ground duels won,43 (61%),28 (39%)
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Aerial duels won,7 (32%),15 (68%)
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Successful dribbles,8 (67%),5 (31%)
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Duels won,49,49
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Ground duels won,35 (49%),37 (51%)
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Aerial duels won,14 (54%),12 (46%)
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Successful dribbles,5 (38%),10 (50%)
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Duels won,38,40
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Ground duels won,27 (49%),28 (51%)
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Aerial duels won,11 (48%),12 (52%)
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Successful dribbles,6 (50%),5 (56%)
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Duels won,48,46
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Ground duels won,30 (54%),26 (46%)
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Aerial duels won,18 (47%),20 (53%)
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Successful dribbles,7 (47%),5 (50%)
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Duels won,32,38
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Ground duels won,26 (47%),29 (53%)
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Aerial duels won,6 (40%),9 (60%)
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Successful dribbles,5 (42%),2 (29%)
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Duels won,44,55
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Ground duels won,27 (42%),38 (58%)
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Aerial duels won,17 (50%),17 (50%)
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Successful dribbles,4 (40%),10 (59%)
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Duels won,63,37
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Ground duels won,44 (66%),23 (34%)
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Aerial duels won,19 (58%),14 (42%)
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Successful dribbles,4 (40%),5 (36%)
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Duels won,43,53
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Ground duels won,32 (46%),37 (54%)
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Aerial duels won,11 (41%),16 (59%)
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Successful dribbles,5 (45%),5 (45%)
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Duels won,51,43
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Ground duels won,32 (52%),30 (48%)
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Aerial duels won,19 (59%),13 (41%)
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Successful dribbles,9 (45%),3 (38%)
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Duels won,58,67
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Ground duels won,34 (44%),43 (56%)
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Aerial duels won,24 (50%),24 (50%)
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Successful dribbles,7 (37%),7 (41%)
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Duels won,54,44
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Ground duels won,43 (58%),31 (42%)
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Aerial duels won,11 (46%),13 (54%)
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Successful dribbles,9 (53%),2 (18%)
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Duels won,53,56
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Ground duels won,40 (55%),33 (45%)
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Aerial duels won,13 (36%),23 (64%)
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Successful dribbles,13 (62%),5 (56%)
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Duels won,54,64
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Ground duels won,30 (45%),36 (55%)
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Aerial duels won,24 (46%),28 (54%)
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Successful dribbles,11 (55%),8 (57%)
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Duels won,38,47
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Ground duels won,28 (49%),29 (51%)
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Aerial duels won,10 (36%),18 (64%)
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Successful dribbles,5 (42%),3 (27%)
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Duels won,40,41
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Ground duels won,25 (45%),30 (55%)
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Aerial duels won,15 (58%),11 (42%)
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Successful dribbles,5 (56%),8 (53%)
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Duels won,49,42
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Ground duels won,41 (56%),32 (44%)
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Aerial duels won,8 (44%),10 (56%)
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Successful dribbles,6 (67%),11 (41%)
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Duels won,56,41
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Ground duels won,36 (54%),31 (46%)
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Aerial duels won,20 (67%),10 (33%)
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Successful dribbles,7 (44%),6 (60%)
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Duels won,45,42
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Ground duels won,23 (45%),28 (55%)
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Aerial duels won,22 (61%),14 (39%)
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Successful dribbles,4 (44%),6 (60%)
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Duels won,68,32
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Ground duels won,45 (66%),23 (34%)
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Aerial duels won,23 (72%),9 (28%)
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Successful dribbles,7 (78%),8 (33%)
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Duels won,50,50
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Ground duels won,33 (52%),31 (48%)
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Aerial duels won,17 (47%),19 (53%)
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Successful dribbles,9 (47%),3 (50%)
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Duels won,59,58
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Ground duels won,44 (55%),36 (45%)
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Aerial duels won,15 (41%),22 (59%)
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Successful dribbles,12 (52%),10 (59%)
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Duels won,69,69
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Ground duels won,56 (54%),48 (46%)
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Aerial duels won,13 (38%),21 (62%)
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Successful dribbles,10 (42%),12 (43%)

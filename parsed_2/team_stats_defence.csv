@@ -1,0 +1,1696 @@
+match_id,match_date,match_round,home_team,home_team_id,away_team,away_team_id,stat,home,away
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Tackles,16,20
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Interceptions,4,11
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Blocks,3,2
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Clearances,41,45
+4813374,2025-08-15T19:00:00.000Z,1,Liverpool,8650,AFC Bournemouth,8678,Keeper saves,1,6
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Tackles,11,10
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Interceptions,10,12
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Blocks,7,0
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Clearances,20,22
+4813375,2025-08-16T11:30:00.000Z,1,Aston Villa,10252,Newcastle United,10261,Keeper saves,3,3
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Tackles,19,15
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Interceptions,9,2
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Blocks,1,1
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Clearances,27,15
+4813376,2025-08-16T14:00:00.000Z,1,Brighton & Hove Albion,10204,Fulham,9879,Keeper saves,1,3
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Tackles,12,20
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Interceptions,9,5
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Blocks,3,2
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Clearances,24,27
+4813377,2025-08-17T13:00:00.000Z,1,Nottingham Forest,10203,Brentford,9937,Keeper saves,2,2
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Tackles,14,12
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Interceptions,9,4
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Blocks,6,1
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Clearances,32,16
+4813378,2025-08-16T14:00:00.000Z,1,Sunderland,8472,West Ham United,8654,Keeper saves,4,2
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Tackles,12,6
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Interceptions,1,7
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Blocks,2,1
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Clearances,26,25
+4813379,2025-08-16T14:00:00.000Z,1,Tottenham Hotspur,8586,Burnley,8191,Keeper saves,4,3
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Tackles,25,18
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Interceptions,6,7
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Blocks,4,3
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Clearances,20,22
+4813380,2025-08-16T16:30:00.000Z,1,Wolverhampton Wanderers,8602,Manchester City,8456,Keeper saves,0,3
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Tackles,13,16
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Interceptions,11,7
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Blocks,4,10
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Clearances,19,41
+4813381,2025-08-17T13:00:00.000Z,1,Chelsea,8455,Crystal Palace,9826,Keeper saves,4,2
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Tackles,22,18
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Interceptions,4,4
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Blocks,3,8
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Clearances,23,30
+4813382,2025-08-17T15:30:00.000Z,1,Manchester United,10260,Arsenal,9825,Keeper saves,2,7
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Tackles,15,16
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Interceptions,9,2
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Blocks,3,10
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Clearances,30,31
+4813383,2025-08-18T19:00:00.000Z,1,Leeds United,8463,Everton,8668,Keeper saves,1,2
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Tackles,12,21
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Interceptions,6,9
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Blocks,2,5
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Clearances,32,30
+4813385,2025-08-23T14:00:00.000Z,2,AFC Bournemouth,8678,Wolverhampton Wanderers,8602,Keeper saves,1,3
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Tackles,12,18
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Interceptions,5,6
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Blocks,2,3
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Clearances,7,20
+4813386,2025-08-23T16:30:00.000Z,2,Arsenal,9825,Leeds United,8463,Keeper saves,1,0
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Tackles,28,14
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Interceptions,11,6
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Blocks,8,3
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Clearances,45,12
+4813387,2025-08-23T14:00:00.000Z,2,Brentford,9937,Aston Villa,10252,Keeper saves,2,1
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Tackles,22,18
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Interceptions,7,7
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Blocks,5,1
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Clearances,29,27
+4813388,2025-08-23T14:00:00.000Z,2,Burnley,8191,Sunderland,8472,Keeper saves,1,0
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Tackles,20,12
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Interceptions,7,10
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Blocks,1,0
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Clearances,21,15
+4813389,2025-08-24T13:00:00.000Z,2,Crystal Palace,9826,Nottingham Forest,10203,Keeper saves,0,3
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Tackles,15,17
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Interceptions,8,5
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Blocks,3,1
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Clearances,35,24
+4813390,2025-08-24T13:00:00.000Z,2,Everton,8668,Brighton & Hove Albion,10204,Keeper saves,4,1
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Tackles,10,17
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Interceptions,8,5
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Blocks,1,5
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Clearances,24,27
+4813391,2025-08-24T15:30:00.000Z,2,Fulham,9879,Manchester United,10260,Keeper saves,3,2
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Tackles,20,24
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Interceptions,6,7
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Blocks,2,3
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Clearances,23,25
+4813392,2025-08-23T11:30:00.000Z,2,Manchester City,8456,Tottenham Hotspur,8586,Keeper saves,3,4
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Tackles,12,13
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Interceptions,8,2
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Blocks,1,3
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Clearances,21,43
+4813393,2025-08-25T19:00:00.000Z,2,Newcastle United,10261,Liverpool,8650,Keeper saves,1,1
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Tackles,11,19
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Interceptions,7,4
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Blocks,1,3
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Clearances,29,17
+4813394,2025-08-22T19:00:00.000Z,2,West Ham United,8654,Chelsea,8455,Keeper saves,2,3
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Tackles,11,26
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Interceptions,6,10
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Blocks,1,1
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Clearances,17,37
+4813395,2025-08-31T18:00:00.000Z,3,Aston Villa,10252,Crystal Palace,9826,Keeper saves,1,4
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Tackles,17,15
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Interceptions,8,9
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Blocks,1,2
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Clearances,10,15
+4813396,2025-08-31T13:00:00.000Z,3,Brighton & Hove Albion,10204,Manchester City,8456,Keeper saves,2,5
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Tackles,19,29
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Interceptions,18,6
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Blocks,3,6
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Clearances,20,20
+4813397,2025-08-30T11:30:00.000Z,3,Chelsea,8455,Fulham,9879,Keeper saves,1,4
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Tackles,18,10
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Interceptions,13,8
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Blocks,3,3
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Clearances,18,6
+4813398,2025-08-30T16:30:00.000Z,3,Leeds United,8463,Newcastle United,10261,Keeper saves,2,1
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Tackles,11,14
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Interceptions,7,9
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Blocks,7,4
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Clearances,29,19
+4813399,2025-08-31T15:30:00.000Z,3,Liverpool,8650,Arsenal,9825,Keeper saves,1,2
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Tackles,16,20
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Interceptions,3,9
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Blocks,2,6
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Clearances,17,39
+4813400,2025-08-30T14:00:00.000Z,3,Manchester United,10260,Burnley,8191,Keeper saves,1,5
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Tackles,19,16
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Interceptions,6,6
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Blocks,0,5
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Clearances,16,32
+4813401,2025-08-31T13:00:00.000Z,3,Nottingham Forest,10203,West Ham United,8654,Keeper saves,5,3
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Tackles,28,9
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Interceptions,7,4
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Blocks,1,3
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Clearances,34,34
+4813402,2025-08-30T14:00:00.000Z,3,Sunderland,8472,Brentford,9937,Keeper saves,3,1
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Tackles,16,28
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Interceptions,4,9
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Blocks,5,1
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Clearances,33,31
+4813403,2025-08-30T14:00:00.000Z,3,Tottenham Hotspur,8586,AFC Bournemouth,8678,Keeper saves,5,1
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Tackles,23,16
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Interceptions,10,16
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Blocks,4,5
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Clearances,19,28
+4813404,2025-08-30T14:00:00.000Z,3,Wolverhampton Wanderers,8602,Everton,8668,Keeper saves,1,2
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Tackles,18,20
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Interceptions,3,6
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Blocks,2,4
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Clearances,35,35
+4813405,2025-09-13T14:00:00.000Z,4,AFC Bournemouth,8678,Brighton & Hove Albion,10204,Keeper saves,1,3
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Tackles,13,12
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Interceptions,7,11
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Blocks,3,5
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Clearances,15,19
+4813406,2025-09-13T11:30:00.000Z,4,Arsenal,9825,Nottingham Forest,10203,Keeper saves,1,2
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Tackles,17,15
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Interceptions,6,13
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Blocks,7,1
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Clearances,33,33
+4813407,2025-09-13T19:00:00.000Z,4,Brentford,9937,Chelsea,8455,Keeper saves,4,3
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Tackles,16,10
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Interceptions,17,7
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Blocks,12,0
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Clearances,48,12
+4813408,2025-09-14T13:00:00.000Z,4,Burnley,8191,Liverpool,8650,Keeper saves,3,0
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Tackles,10,13
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Interceptions,6,10
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Blocks,2,4
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Clearances,25,34
+4813409,2025-09-13T14:00:00.000Z,4,Crystal Palace,9826,Sunderland,8472,Keeper saves,0,6
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Tackles,23,16
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Interceptions,5,4
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Blocks,5,9
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Clearances,17,19
+4813410,2025-09-13T14:00:00.000Z,4,Everton,8668,Aston Villa,10252,Keeper saves,1,2
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Tackles,24,18
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Interceptions,6,7
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Blocks,4,0
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Clearances,23,30
+4813411,2025-09-13T14:00:00.000Z,4,Fulham,9879,Leeds United,8463,Keeper saves,3,3
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Tackles,13,23
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Interceptions,10,13
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Blocks,2,0
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Clearances,33,10
+4813412,2025-09-14T15:30:00.000Z,4,Manchester City,8456,Manchester United,10260,Keeper saves,2,3
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Tackles,10,16
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Interceptions,6,14
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Blocks,2,5
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Clearances,20,34
+4813413,2025-09-13T14:00:00.000Z,4,Newcastle United,10261,Wolverhampton Wanderers,8602,Keeper saves,3,3
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Tackles,13,16
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Interceptions,5,3
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Blocks,5,0
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Clearances,41,10
+4813414,2025-09-13T16:30:00.000Z,4,West Ham United,8654,Tottenham Hotspur,8586,Keeper saves,2,4
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Tackles,15,19
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Interceptions,16,8
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Blocks,0,5
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Clearances,28,35
+4813415,2025-09-21T13:00:00.000Z,5,AFC Bournemouth,8678,Newcastle United,10261,Keeper saves,1,2
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Tackles,20,13
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Interceptions,5,5
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Blocks,0,2
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Clearances,18,60
+4813416,2025-09-21T15:30:00.000Z,5,Arsenal,9825,Manchester City,8456,Keeper saves,2,2
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Tackles,25,26
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Interceptions,5,9
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Blocks,2,1
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Clearances,40,17
+4813417,2025-09-20T14:00:00.000Z,5,Brighton & Hove Albion,10204,Tottenham Hotspur,8586,Keeper saves,2,2
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Tackles,11,11
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Interceptions,10,7
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Blocks,7,3
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Clearances,35,29
+4813418,2025-09-20T14:00:00.000Z,5,Burnley,8191,Nottingham Forest,10203,Keeper saves,7,4
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Tackles,19,13
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Interceptions,6,5
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Blocks,3,5
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Clearances,39,18
+4813419,2025-09-20T19:00:00.000Z,5,Fulham,9879,Brentford,9937,Keeper saves,2,2
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Tackles,18,18
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Interceptions,12,10
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Blocks,3,5
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Clearances,37,23
+4813420,2025-09-20T11:30:00.000Z,5,Liverpool,8650,Everton,8668,Keeper saves,1,1
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Tackles,21,16
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Interceptions,10,8
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Blocks,2,3
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Clearances,19,29
+4813421,2025-09-20T16:30:00.000Z,5,Manchester United,10260,Chelsea,8455,Keeper saves,0,2
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Tackles,20,11
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Interceptions,8,3
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Blocks,6,4
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Clearances,34,28
+4813422,2025-09-21T13:00:00.000Z,5,Sunderland,8472,Aston Villa,10252,Keeper saves,1,3
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Tackles,9,22
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Interceptions,7,10
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Blocks,6,1
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Clearances,22,35
+4813423,2025-09-20T14:00:00.000Z,5,West Ham United,8654,Crystal Palace,9826,Keeper saves,1,2
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Tackles,28,20
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Interceptions,3,7
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Blocks,0,3
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Clearances,16,49
+4813424,2025-09-20T14:00:00.000Z,5,Wolverhampton Wanderers,8602,Leeds United,8463,Keeper saves,1,5
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Tackles,10,16
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Interceptions,7,9
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Blocks,4,2
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Clearances,26,23
+4813425,2025-09-28T13:00:00.000Z,6,Aston Villa,10252,Fulham,9879,Keeper saves,3,1
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Tackles,14,16
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Interceptions,7,4
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Blocks,4,1
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Clearances,24,29
+4813426,2025-09-27T11:30:00.000Z,6,Brentford,9937,Manchester United,10260,Keeper saves,5,5
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Tackles,21,21
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Interceptions,10,12
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Blocks,2,6
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Clearances,8,26
+4813427,2025-09-27T14:00:00.000Z,6,Chelsea,8455,Brighton & Hove Albion,10204,Keeper saves,0,2
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Tackles,24,7
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Interceptions,9,10
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Blocks,4,1
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Clearances,32,36
+4813428,2025-09-27T14:00:00.000Z,6,Crystal Palace,9826,Liverpool,8650,Keeper saves,3,5
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Tackles,11,16
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Interceptions,5,6
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Blocks,5,3
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Clearances,37,36
+4813429,2025-09-29T19:00:00.000Z,6,Everton,8668,West Ham United,8654,Keeper saves,2,5
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Tackles,27,23
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Interceptions,9,7
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Blocks,3,6
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Clearances,25,30
+4813430,2025-09-27T14:00:00.000Z,6,Leeds United,8463,AFC Bournemouth,8678,Keeper saves,3,6
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Tackles,8,20
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Interceptions,4,10
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Blocks,5,6
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Clearances,19,31
+4813431,2025-09-27T14:00:00.000Z,6,Manchester City,8456,Burnley,8191,Keeper saves,1,5
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Tackles,12,13
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Interceptions,8,10
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Blocks,6,3
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Clearances,41,29
+4813432,2025-09-28T15:30:00.000Z,6,Newcastle United,10261,Arsenal,9825,Keeper saves,5,2
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Tackles,16,10
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Interceptions,1,6
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Blocks,3,6
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Clearances,20,42
+4813433,2025-09-27T16:30:00.000Z,6,Nottingham Forest,10203,Sunderland,8472,Keeper saves,2,6
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Tackles,17,31
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Interceptions,10,10
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Blocks,1,2
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Clearances,19,41
+4813434,2025-09-27T19:00:00.000Z,6,Tottenham Hotspur,8586,Wolverhampton Wanderers,8602,Keeper saves,2,2
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Tackles,10,11
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Interceptions,8,7
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Blocks,4,3
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Clearances,23,38
+4813435,2025-10-03T19:00:00.000Z,7,AFC Bournemouth,8678,Fulham,9879,Keeper saves,3,3
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Tackles,23,17
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Interceptions,7,12
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Blocks,1,9
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Clearances,27,50
+4813436,2025-10-04T14:00:00.000Z,7,Arsenal,9825,West Ham United,8654,Keeper saves,0,3
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Tackles,15,27
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Interceptions,5,13
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Blocks,2,3
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Clearances,23,5
+4813437,2025-10-05T13:00:00.000Z,7,Aston Villa,10252,Burnley,8191,Keeper saves,1,5
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Tackles,16,14
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Interceptions,11,6
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Blocks,3,2
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Clearances,14,21
+4813438,2025-10-05T15:30:00.000Z,7,Brentford,9937,Manchester City,8456,Keeper saves,3,1
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Tackles,21,16
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Interceptions,13,9
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Blocks,5,2
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Clearances,12,26
+4813439,2025-10-04T16:30:00.000Z,7,Chelsea,8455,Liverpool,8650,Keeper saves,1,4
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Tackles,19,31
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Interceptions,11,14
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Blocks,5,2
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Clearances,35,38
+4813440,2025-10-05T13:00:00.000Z,7,Everton,8668,Crystal Palace,9826,Keeper saves,5,5
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Tackles,19,15
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Interceptions,6,6
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Blocks,2,2
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Clearances,25,34
+4813441,2025-10-04T11:30:00.000Z,7,Leeds United,8463,Tottenham Hotspur,8586,Keeper saves,1,3
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Tackles,17,21
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Interceptions,10,10
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Blocks,1,2
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Clearances,24,31
+4813442,2025-10-04T14:00:00.000Z,7,Manchester United,10260,Sunderland,8472,Keeper saves,3,4
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Tackles,16,13
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Interceptions,9,9
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Blocks,0,5
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Clearances,16,38
+4813443,2025-10-05T13:00:00.000Z,7,Newcastle United,10261,Nottingham Forest,10203,Keeper saves,4,7
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Tackles,26,19
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Interceptions,9,9
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Blocks,4,0
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Clearances,32,16
+4813444,2025-10-05T13:00:00.000Z,7,Wolverhampton Wanderers,8602,Brighton & Hove Albion,10204,Keeper saves,5,3
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Tackles,21,17
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Interceptions,5,7
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Blocks,5,5
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Clearances,30,22
+4813445,2025-10-18T14:00:00.000Z,8,Brighton & Hove Albion,10204,Newcastle United,10261,Keeper saves,2,3
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Tackles,14,13
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Interceptions,17,12
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Blocks,3,0
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Clearances,50,12
+4813446,2025-10-18T14:00:00.000Z,8,Burnley,8191,Leeds United,8463,Keeper saves,4,1
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Tackles,23,18
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Interceptions,6,12
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Blocks,0,6
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Clearances,32,47
+4813447,2025-10-18T14:00:00.000Z,8,Crystal Palace,9826,AFC Bournemouth,8678,Keeper saves,2,4
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Tackles,20,9
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Interceptions,7,1
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Blocks,4,2
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Clearances,35,29
+4813448,2025-10-18T16:30:00.000Z,8,Fulham,9879,Arsenal,9825,Keeper saves,4,0
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Tackles,13,15
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Interceptions,5,6
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Blocks,3,2
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Clearances,28,46
+4813449,2025-10-19T15:30:00.000Z,8,Liverpool,8650,Manchester United,10260,Keeper saves,2,5
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Tackles,15,18
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Interceptions,5,7
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Blocks,2,7
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Clearances,26,28
+4813450,2025-10-18T14:00:00.000Z,8,Manchester City,8456,Everton,8668,Keeper saves,1,5
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Tackles,19,15
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Interceptions,9,13
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Blocks,5,2
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Clearances,15,19
+4813451,2025-10-18T11:30:00.000Z,8,Nottingham Forest,10203,Chelsea,8455,Keeper saves,3,2
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Tackles,14,15
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Interceptions,7,8
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Blocks,4,3
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Clearances,36,40
+4813452,2025-10-18T14:00:00.000Z,8,Sunderland,8472,Wolverhampton Wanderers,8602,Keeper saves,3,1
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Tackles,25,24
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Interceptions,6,2
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Blocks,2,1
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Clearances,29,29
+4813453,2025-10-19T13:00:00.000Z,8,Tottenham Hotspur,8586,Aston Villa,10252,Keeper saves,0,2
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Tackles,16,11
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Interceptions,2,7
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Blocks,6,3
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Clearances,39,26
+4813454,2025-10-20T19:00:00.000Z,8,West Ham United,8654,Brentford,9937,Keeper saves,4,1
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Tackles,9,19
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Interceptions,12,9
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Blocks,2,4
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Clearances,16,18
+4813455,2025-10-26T14:00:00.000Z,9,AFC Bournemouth,8678,Nottingham Forest,10203,Keeper saves,4,3
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Tackles,12,16
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Interceptions,6,12
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Blocks,3,3
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Clearances,28,44
+4813456,2025-10-26T14:00:00.000Z,9,Arsenal,9825,Crystal Palace,9826,Keeper saves,1,2
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Tackles,18,14
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Interceptions,7,11
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Blocks,10,5
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Clearances,19,19
+4813457,2025-10-26T14:00:00.000Z,9,Aston Villa,10252,Manchester City,8456,Keeper saves,3,2
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Tackles,15,21
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Interceptions,14,4
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Blocks,6,2
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Clearances,35,41
+4813458,2025-10-25T19:00:00.000Z,9,Brentford,9937,Liverpool,8650,Keeper saves,3,5
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Tackles,8,14
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Interceptions,3,8
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Blocks,4,4
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Clearances,18,33
+4813459,2025-10-25T14:00:00.000Z,9,Chelsea,8455,Sunderland,8472,Keeper saves,2,6
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Tackles,19,20
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Interceptions,6,6
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Blocks,1,5
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Clearances,27,54
+4813460,2025-10-26T16:30:00.000Z,9,Everton,8668,Tottenham Hotspur,8586,Keeper saves,1,2
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Tackles,21,13
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Interceptions,13,4
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Blocks,3,3
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Clearances,39,12
+4813461,2025-10-24T19:00:00.000Z,9,Leeds United,8463,West Ham United,8654,Keeper saves,2,3
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Tackles,21,18
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Interceptions,14,12
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Blocks,4,1
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Clearances,15,18
+4813462,2025-10-25T16:30:00.000Z,9,Manchester United,10260,Brighton & Hove Albion,10204,Keeper saves,3,5
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Tackles,14,19
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Interceptions,7,9
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Blocks,4,5
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Clearances,20,21
+4813463,2025-10-25T14:00:00.000Z,9,Newcastle United,10261,Fulham,9879,Keeper saves,4,5
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Tackles,14,19
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Interceptions,9,5
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Blocks,3,2
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Clearances,24,42
+4813464,2025-10-26T14:00:00.000Z,9,Wolverhampton Wanderers,8602,Burnley,8191,Keeper saves,4,5
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Tackles,24,12
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Interceptions,3,6
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Blocks,1,2
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Clearances,14,19
+4813465,2025-11-01T15:00:00.000Z,10,Brighton & Hove Albion,10204,Leeds United,8463,Keeper saves,2,4
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Tackles,14,16
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Interceptions,7,6
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Blocks,2,0
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Clearances,28,28
+4813466,2025-11-01T15:00:00.000Z,10,Burnley,8191,Arsenal,9825,Keeper saves,5,0
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Tackles,13,16
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Interceptions,12,4
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Blocks,2,4
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Clearances,31,38
+4813467,2025-11-01T15:00:00.000Z,10,Crystal Palace,9826,Brentford,9937,Keeper saves,2,2
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Tackles,6,17
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Interceptions,4,10
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Blocks,1,8
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Clearances,22,31
+4813468,2025-11-01T15:00:00.000Z,10,Fulham,9879,Wolverhampton Wanderers,8602,Keeper saves,2,4
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Tackles,12,11
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Interceptions,6,6
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Blocks,1,5
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Clearances,25,26
+4813469,2025-11-01T20:00:00.000Z,10,Liverpool,8650,Aston Villa,10252,Keeper saves,3,2
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Tackles,10,23
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Interceptions,9,5
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Blocks,1,4
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Clearances,23,27
+4813470,2025-11-02T16:30:00.000Z,10,Manchester City,8456,AFC Bournemouth,8678,Keeper saves,4,4
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Tackles,17,12
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Interceptions,11,10
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Blocks,6,6
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Clearances,17,22
+4813471,2025-11-01T15:00:00.000Z,10,Nottingham Forest,10203,Manchester United,10260,Keeper saves,4,1
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Tackles,14,14
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Interceptions,5,8
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Blocks,3,7
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Clearances,21,45
+4813472,2025-11-03T20:00:00.000Z,10,Sunderland,8472,Everton,8668,Keeper saves,1,2
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Tackles,30,20
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Interceptions,4,17
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Blocks,1,1
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Clearances,20,19
+4813473,2025-11-01T17:30:00.000Z,10,Tottenham Hotspur,8586,Chelsea,8455,Keeper saves,8,1
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Tackles,21,8
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Interceptions,7,9
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Blocks,2,3
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Clearances,41,19
+4813474,2025-11-02T14:00:00.000Z,10,West Ham United,8654,Newcastle United,10261,Keeper saves,3,7
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Tackles,20,16
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Interceptions,6,11
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Blocks,4,4
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Clearances,22,35
+4813475,2025-11-09T14:00:00.000Z,11,Aston Villa,10252,AFC Bournemouth,8678,Keeper saves,3,4
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Tackles,17,10
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Interceptions,10,5
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Blocks,1,4
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Clearances,16,56
+4813476,2025-11-09T14:00:00.000Z,11,Brentford,9937,Newcastle United,10261,Keeper saves,0,4
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Tackles,9,10
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Interceptions,7,12
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Blocks,0,5
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Clearances,15,30
+4813477,2025-11-08T20:00:00.000Z,11,Chelsea,8455,Wolverhampton Wanderers,8602,Keeper saves,0,5
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Tackles,21,16
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Interceptions,14,4
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Blocks,3,1
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Clearances,32,22
+4813478,2025-11-09T14:00:00.000Z,11,Crystal Palace,9826,Brighton & Hove Albion,10204,Keeper saves,3,2
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Tackles,15,17
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Interceptions,4,13
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Blocks,2,4
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Clearances,23,34
+4813479,2025-11-08T15:00:00.000Z,11,Everton,8668,Fulham,9879,Keeper saves,4,3
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Tackles,17,8
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Interceptions,9,9
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Blocks,4,5
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Clearances,23,13
+4813480,2025-11-09T16:30:00.000Z,11,Manchester City,8456,Liverpool,8650,Keeper saves,2,3
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Tackles,27,15
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Interceptions,6,9
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Blocks,2,5
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Clearances,27,28
+4813481,2025-11-09T14:00:00.000Z,11,Nottingham Forest,10203,Leeds United,8463,Keeper saves,2,3
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Tackles,16,12
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Interceptions,6,3
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Blocks,4,2
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Clearances,39,25
+4813482,2025-11-08T17:30:00.000Z,11,Sunderland,8472,Arsenal,9825,Keeper saves,5,0
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Tackles,26,21
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Interceptions,7,6
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Blocks,1,2
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Clearances,17,23
+4813483,2025-11-08T12:30:00.000Z,11,Tottenham Hotspur,8586,Manchester United,10260,Keeper saves,0,2
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Tackles,14,16
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Interceptions,13,7
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Blocks,7,8
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Clearances,30,28
+4813484,2025-11-08T15:00:00.000Z,11,West Ham United,8654,Burnley,8191,Keeper saves,5,3
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Tackles,19,13
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Interceptions,7,9
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Blocks,1,7
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Clearances,11,57
+4813485,2025-11-22T15:00:00.000Z,12,AFC Bournemouth,8678,West Ham United,8654,Keeper saves,0,10
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Tackles,23,21
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Interceptions,11,8
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Blocks,0,2
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Clearances,17,34
+4813486,2025-11-23T16:30:00.000Z,12,Arsenal,9825,Tottenham Hotspur,8586,Keeper saves,1,4
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Tackles,23,20
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Interceptions,8,13
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Blocks,1,1
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Clearances,19,29
+4813487,2025-11-22T15:00:00.000Z,12,Brighton & Hove Albion,10204,Brentford,9937,Keeper saves,3,3
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Tackles,16,15
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Interceptions,12,12
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Blocks,5,3
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Clearances,28,19
+4813488,2025-11-22T12:30:00.000Z,12,Burnley,8191,Chelsea,8455,Keeper saves,3,2
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Tackles,11,21
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Interceptions,6,9
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Blocks,1,6
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Clearances,28,25
+4813489,2025-11-22T15:00:00.000Z,12,Fulham,9879,Sunderland,8472,Keeper saves,2,4
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Tackles,26,20
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Interceptions,12,7
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Blocks,3,5
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Clearances,21,18
+4813490,2025-11-23T14:00:00.000Z,12,Leeds United,8463,Aston Villa,10252,Keeper saves,2,3
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Tackles,15,27
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Interceptions,4,7
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Blocks,5,10
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Clearances,17,46
+4813491,2025-11-22T15:00:00.000Z,12,Liverpool,8650,Nottingham Forest,10203,Keeper saves,4,3
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Tackles,14,6
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Interceptions,8,11
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Blocks,1,6
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Clearances,19,46
+4813492,2025-11-24T20:00:00.000Z,12,Manchester United,10260,Everton,8668,Keeper saves,0,6
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Tackles,17,13
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Interceptions,7,10
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Blocks,4,1
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Clearances,36,15
+4813493,2025-11-22T17:30:00.000Z,12,Newcastle United,10261,Manchester City,8456,Keeper saves,3,3
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Tackles,21,19
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Interceptions,8,10
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Blocks,2,2
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Clearances,44,30
+4813494,2025-11-22T15:00:00.000Z,12,Wolverhampton Wanderers,8602,Crystal Palace,9826,Keeper saves,2,1
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Tackles,16,22
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Interceptions,4,6
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Blocks,3,4
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Clearances,26,28
+4813495,2025-11-30T14:05:00.000Z,13,Aston Villa,10252,Wolverhampton Wanderers,8602,Keeper saves,4,5
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Tackles,9,26
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Interceptions,11,7
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Blocks,3,1
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Clearances,51,37
+4813496,2025-11-29T15:00:00.000Z,13,Brentford,9937,Burnley,8191,Keeper saves,1,1
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Tackles,13,15
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Interceptions,6,10
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Blocks,1,2
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Clearances,30,17
+4813497,2025-11-30T16:30:00.000Z,13,Chelsea,8455,Arsenal,9825,Keeper saves,3,3
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Tackles,14,16
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Interceptions,7,10
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Blocks,0,5
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Clearances,44,31
+4813498,2025-11-30T12:00:00.000Z,13,Crystal Palace,9826,Manchester United,10260,Keeper saves,4,2
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Tackles,19,16
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Interceptions,9,3
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Blocks,5,2
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Clearances,19,30
+4813499,2025-11-29T17:30:00.000Z,13,Everton,8668,Newcastle United,10261,Keeper saves,3,1
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Tackles,6,26
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Interceptions,2,8
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Blocks,3,6
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Clearances,25,21
+4813500,2025-11-29T15:00:00.000Z,13,Manchester City,8456,Leeds United,8463,Keeper saves,1,6
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Tackles,22,19
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Interceptions,7,13
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Blocks,7,8
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Clearances,19,37
+4813501,2025-11-30T14:05:00.000Z,13,Nottingham Forest,10203,Brighton & Hove Albion,10204,Keeper saves,3,3
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Tackles,14,19
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Interceptions,8,9
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Blocks,4,2
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Clearances,26,21
+4813502,2025-11-29T15:00:00.000Z,13,Sunderland,8472,AFC Bournemouth,8678,Keeper saves,4,3
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Tackles,14,29
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Interceptions,13,9
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Blocks,3,7
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Clearances,18,47
+4813503,2025-11-29T20:00:00.000Z,13,Tottenham Hotspur,8586,Fulham,9879,Keeper saves,1,0
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Tackles,13,11
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Interceptions,9,4
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Blocks,0,5
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Clearances,21,29
+4813504,2025-11-30T14:05:00.000Z,13,West Ham United,8654,Liverpool,8650,Keeper saves,3,0
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Tackles,15,18
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Interceptions,3,4
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Blocks,4,2
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Clearances,55,24
+4813505,2025-12-02T19:30:00.000Z,14,AFC Bournemouth,8678,Everton,8668,Keeper saves,2,2
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Tackles,26,19
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Interceptions,6,10
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Blocks,3,4
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Clearances,25,34
+4813506,2025-12-03T19:30:00.000Z,14,Arsenal,9825,Brentford,9937,Keeper saves,1,5
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Tackles,23,23
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Interceptions,9,8
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Blocks,2,3
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Clearances,16,25
+4813507,2025-12-03T19:30:00.000Z,14,Brighton & Hove Albion,10204,Aston Villa,10252,Keeper saves,6,4
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Tackles,13,17
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Interceptions,16,11
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Blocks,0,6
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Clearances,42,42
+4813508,2025-12-03T19:30:00.000Z,14,Burnley,8191,Crystal Palace,9826,Keeper saves,2,3
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Tackles,18,16
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Interceptions,11,16
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Blocks,4,4
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Clearances,19,27
+4813509,2025-12-02T19:30:00.000Z,14,Fulham,9879,Manchester City,8456,Keeper saves,0,1
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Tackles,21,16
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Interceptions,9,3
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Blocks,5,2
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Clearances,32,35
+4813510,2025-12-03T20:15:00.000Z,14,Leeds United,8463,Chelsea,8455,Keeper saves,1,2
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Tackles,12,15
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Interceptions,6,9
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Blocks,2,10
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Clearances,26,47
+4813511,2025-12-03T20:15:00.000Z,14,Liverpool,8650,Sunderland,8472,Keeper saves,4,4
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Tackles,19,15
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Interceptions,5,20
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Blocks,6,9
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Clearances,17,39
+4813512,2025-12-04T20:00:00.000Z,14,Manchester United,10260,West Ham United,8654,Keeper saves,1,3
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Tackles,18,17
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Interceptions,9,8
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Blocks,5,8
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Clearances,28,37
+4813513,2025-12-02T20:15:00.000Z,14,Newcastle United,10261,Tottenham Hotspur,8586,Keeper saves,0,4
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Tackles,19,17
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Interceptions,10,5
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Blocks,4,2
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Clearances,19,19
+4813514,2025-12-03T19:30:00.000Z,14,Wolverhampton Wanderers,8602,Nottingham Forest,10203,Keeper saves,2,1
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Tackles,17,17
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Interceptions,14,10
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Blocks,1,2
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Clearances,23,26
+4813515,2025-12-06T15:00:00.000Z,15,AFC Bournemouth,8678,Chelsea,8455,Keeper saves,4,5
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Tackles,15,20
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Interceptions,6,11
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Blocks,2,7
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Clearances,23,24
+4813516,2025-12-06T12:30:00.000Z,15,Aston Villa,10252,Arsenal,9825,Keeper saves,7,4
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Tackles,12,14
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Interceptions,9,13
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Blocks,3,9
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Clearances,13,41
+4813517,2025-12-07T14:00:00.000Z,15,Brighton & Hove Albion,10204,West Ham United,8654,Keeper saves,4,4
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Tackles,15,24
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Interceptions,11,6
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Blocks,3,4
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Clearances,42,35
+4813518,2025-12-06T15:00:00.000Z,15,Everton,8668,Nottingham Forest,10203,Keeper saves,2,3
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Tackles,12,20
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Interceptions,8,9
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Blocks,5,3
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Clearances,23,28
+4813519,2025-12-07T16:30:00.000Z,15,Fulham,9879,Crystal Palace,9826,Keeper saves,3,3
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Tackles,9,17
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Interceptions,10,5
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Blocks,4,2
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Clearances,19,28
+4813520,2025-12-06T17:30:00.000Z,15,Leeds United,8463,Liverpool,8650,Keeper saves,4,2
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Tackles,8,20
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Interceptions,4,8
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Blocks,3,5
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Clearances,21,28
+4813521,2025-12-06T15:00:00.000Z,15,Manchester City,8456,Sunderland,8472,Keeper saves,1,2
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Tackles,19,15
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Interceptions,1,7
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Blocks,2,3
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Clearances,27,28
+4813522,2025-12-06T15:00:00.000Z,15,Newcastle United,10261,Burnley,8191,Keeper saves,2,6
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Tackles,17,24
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Interceptions,11,7
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Blocks,1,3
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Clearances,29,34
+4813523,2025-12-06T15:00:00.000Z,15,Tottenham Hotspur,8586,Brentford,9937,Keeper saves,1,5
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Tackles,26,16
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Interceptions,13,7
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Blocks,15,2
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Clearances,24,27
+4813524,2025-12-08T20:00:00.000Z,15,Wolverhampton Wanderers,8602,Manchester United,10260,Keeper saves,4,1
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Tackles,5,8
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Interceptions,8,5
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Blocks,1,3
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Clearances,21,54
+4813525,2025-12-13T20:00:00.000Z,16,Arsenal,9825,Wolverhampton Wanderers,8602,Keeper saves,1,2
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Tackles,12,15
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Interceptions,8,7
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Blocks,7,1
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Clearances,44,43
+4813526,2025-12-14T16:30:00.000Z,16,Brentford,9937,Leeds United,8463,Keeper saves,3,1
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Tackles,13,22
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Interceptions,9,12
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Blocks,0,4
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Clearances,10,38
+4813527,2025-12-13T17:30:00.000Z,16,Burnley,8191,Fulham,9879,Keeper saves,1,6
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Tackles,15,22
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Interceptions,11,8
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Blocks,4,3
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Clearances,32,12
+4813528,2025-12-13T15:00:00.000Z,16,Chelsea,8455,Everton,8668,Keeper saves,2,3
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Tackles,23,14
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Interceptions,6,8
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Blocks,0,6
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Clearances,20,39
+4813529,2025-12-14T14:00:00.000Z,16,Crystal Palace,9826,Manchester City,8456,Keeper saves,3,4
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Tackles,22,13
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Interceptions,8,6
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Blocks,6,5
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Clearances,31,6
+4813530,2025-12-13T15:00:00.000Z,16,Liverpool,8650,Brighton & Hove Albion,10204,Keeper saves,1,2
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Tackles,16,14
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Interceptions,3,8
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Blocks,0,10
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Clearances,47,29
+4813531,2025-12-15T20:00:00.000Z,16,Manchester United,10260,AFC Bournemouth,8678,Keeper saves,5,5
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Tackles,17,30
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Interceptions,12,11
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Blocks,4,2
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Clearances,23,17
+4813532,2025-12-14T14:00:00.000Z,16,Nottingham Forest,10203,Tottenham Hotspur,8586,Keeper saves,1,3
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Tackles,10,8
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Interceptions,11,3
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Blocks,3,2
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Clearances,29,53
+4813533,2025-12-14T14:00:00.000Z,16,Sunderland,8472,Newcastle United,10261,Keeper saves,2,1
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Tackles,17,22
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Interceptions,9,6
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Blocks,1,2
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Clearances,14,13
+4813534,2025-12-14T14:00:00.000Z,16,West Ham United,8654,Aston Villa,10252,Keeper saves,2,1
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Tackles,21,15
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Interceptions,8,10
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Blocks,2,3
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Clearances,31,38
+4813535,2025-12-20T15:00:00.000Z,17,AFC Bournemouth,8678,Burnley,8191,Keeper saves,0,0
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Tackles,18,26
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Interceptions,7,9
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Blocks,3,5
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Clearances,22,21
+4813536,2025-12-21T16:30:00.000Z,17,Aston Villa,10252,Manchester United,10260,Keeper saves,5,2
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Tackles,12,25
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Interceptions,7,9
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Blocks,4,5
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Clearances,30,22
+4813537,2025-12-20T15:00:00.000Z,17,Brighton & Hove Albion,10204,Sunderland,8472,Keeper saves,6,4
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Tackles,26,14
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Interceptions,8,7
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Blocks,3,1
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Clearances,23,32
+4813538,2025-12-20T20:00:00.000Z,17,Everton,8668,Arsenal,9825,Keeper saves,0,1
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Tackles,21,10
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Interceptions,10,8
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Blocks,4,6
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Clearances,29,16
+4813539,2025-12-22T20:00:00.000Z,17,Fulham,9879,Nottingham Forest,10203,Keeper saves,2,0
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Tackles,15,22
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Interceptions,7,6
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Blocks,3,7
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Clearances,29,58
+4813540,2025-12-20T20:00:00.000Z,17,Leeds United,8463,Crystal Palace,9826,Keeper saves,2,2
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Tackles,12,24
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Interceptions,9,12
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Blocks,0,2
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Clearances,9,13
+4813541,2025-12-20T15:00:00.000Z,17,Manchester City,8456,West Ham United,8654,Keeper saves,4,5
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Tackles,13,11
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Interceptions,14,13
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Blocks,4,0
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Clearances,19,24
+4813542,2025-12-20T12:30:00.000Z,17,Newcastle United,10261,Chelsea,8455,Keeper saves,2,3
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Tackles,11,4
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Interceptions,7,7
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Blocks,3,6
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Clearances,33,22
+4813543,2025-12-20T17:30:00.000Z,17,Tottenham Hotspur,8586,Liverpool,8650,Keeper saves,2,4
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Tackles,16,12
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Interceptions,9,16
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Blocks,0,6
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Clearances,37,36
+4813544,2025-12-20T15:00:00.000Z,17,Wolverhampton Wanderers,8602,Brentford,9937,Keeper saves,4,2
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Tackles,14,16
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Interceptions,9,5
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Blocks,2,9
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Clearances,16,28
+4813545,2025-12-27T15:00:00.000Z,18,Arsenal,9825,Brighton & Hove Albion,10204,Keeper saves,2,5
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Tackles,12,18
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Interceptions,10,7
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Blocks,9,5
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Clearances,51,27
+4813546,2025-12-27T15:00:00.000Z,18,Brentford,9937,AFC Bournemouth,8678,Keeper saves,9,4
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Tackles,22,25
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Interceptions,4,11
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Blocks,3,7
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Clearances,39,48
+4813547,2025-12-27T15:00:00.000Z,18,Burnley,8191,Everton,8668,Keeper saves,6,0
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Tackles,26,8
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Interceptions,9,4
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Blocks,2,7
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Clearances,6,28
+4813548,2025-12-27T17:30:00.000Z,18,Chelsea,8455,Aston Villa,10252,Keeper saves,6,2
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Tackles,16,20
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Interceptions,7,6
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Blocks,0,5
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Clearances,23,50
+4813549,2025-12-28T16:30:00.000Z,18,Crystal Palace,9826,Tottenham Hotspur,8586,Keeper saves,3,2
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Tackles,19,16
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Interceptions,9,8
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Blocks,1,3
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Clearances,21,24
+4813550,2025-12-27T15:00:00.000Z,18,Liverpool,8650,Wolverhampton Wanderers,8602,Keeper saves,3,2
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Tackles,20,14
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Interceptions,18,6
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Blocks,7,0
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Clearances,45,13
+4813551,2025-12-26T20:00:00.000Z,18,Manchester United,10260,Newcastle United,10261,Keeper saves,3,3
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Tackles,15,14
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Interceptions,8,4
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Blocks,6,3
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Clearances,22,37
+4813552,2025-12-27T12:30:00.000Z,18,Nottingham Forest,10203,Manchester City,8456,Keeper saves,3,1
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Tackles,14,14
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Interceptions,5,6
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Blocks,6,2
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Clearances,42,20
+4813553,2025-12-28T14:00:00.000Z,18,Sunderland,8472,Leeds United,8463,Keeper saves,4,2
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Tackles,29,16
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Interceptions,9,12
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Blocks,6,5
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Clearances,25,34
+4813554,2025-12-27T15:00:00.000Z,18,West Ham United,8654,Fulham,9879,Keeper saves,4,2
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Tackles,17,10
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Interceptions,8,3
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Blocks,4,7
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Clearances,17,17
+4813555,2025-12-30T20:15:00.000Z,19,Arsenal,9825,Aston Villa,10252,Keeper saves,2,3
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Tackles,18,18
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Interceptions,9,10
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Blocks,5,2
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Clearances,20,33
+4813556,2026-01-01T20:00:00.000Z,19,Brentford,9937,Tottenham Hotspur,8586,Keeper saves,2,2
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Tackles,21,19
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Interceptions,11,11
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Blocks,8,4
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Clearances,27,36
+4813557,2025-12-30T19:30:00.000Z,19,Burnley,8191,Newcastle United,10261,Keeper saves,4,2
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Tackles,17,16
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Interceptions,8,17
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Blocks,4,8
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Clearances,29,41
+4813558,2025-12-30T19:30:00.000Z,19,Chelsea,8455,AFC Bournemouth,8678,Keeper saves,4,2
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Tackles,14,16
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Interceptions,9,9
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Blocks,6,3
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Clearances,29,35
+4813559,2026-01-01T17:30:00.000Z,19,Crystal Palace,9826,Fulham,9879,Keeper saves,4,1
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Tackles,8,18
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Interceptions,6,11
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Blocks,1,8
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Clearances,21,37
+4813560,2026-01-01T17:30:00.000Z,19,Liverpool,8650,Leeds United,8463,Keeper saves,2,4
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Tackles,21,20
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Interceptions,4,10
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Blocks,1,4
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Clearances,16,28
+4813561,2025-12-30T20:15:00.000Z,19,Manchester United,10260,Wolverhampton Wanderers,8602,Keeper saves,3,5
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Tackles,21,23
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Interceptions,5,9
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Blocks,4,7
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Clearances,12,53
+4813562,2025-12-30T19:30:00.000Z,19,Nottingham Forest,10203,Everton,8668,Keeper saves,1,6
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Tackles,18,23
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Interceptions,17,12
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Blocks,5,2
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Clearances,31,21
+4813563,2026-01-01T20:00:00.000Z,19,Sunderland,8472,Manchester City,8456,Keeper saves,4,4
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Tackles,27,13
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Interceptions,9,16
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Blocks,4,2
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Clearances,27,24
+4813564,2025-12-30T19:30:00.000Z,19,West Ham United,8654,Brighton & Hove Albion,10204,Keeper saves,5,2
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Tackles,16,25
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Interceptions,4,7
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Blocks,4,5
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Clearances,37,30
+4813565,2026-01-03T17:30:00.000Z,20,AFC Bournemouth,8678,Arsenal,9825,Keeper saves,2,1
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Tackles,18,19
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Interceptions,11,14
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Blocks,2,4
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Clearances,12,28
+4813566,2026-01-03T12:30:00.000Z,20,Aston Villa,10252,Nottingham Forest,10203,Keeper saves,4,1
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Tackles,17,25
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Interceptions,6,3
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Blocks,1,4
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Clearances,25,21
+4813567,2026-01-03T15:00:00.000Z,20,Brighton & Hove Albion,10204,Burnley,8191,Keeper saves,2,2
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Tackles,24,16
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Interceptions,7,10
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Blocks,2,6
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Clearances,22,24
+4813568,2026-01-04T15:00:00.000Z,20,Everton,8668,Brentford,9937,Keeper saves,3,4
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Tackles,15,7
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Interceptions,10,5
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Blocks,3,2
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Clearances,40,24
+4813569,2026-01-04T15:15:00.000Z,20,Fulham,9879,Liverpool,8650,Keeper saves,0,0
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Tackles,18,25
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Interceptions,17,8
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Blocks,4,2
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Clearances,23,38
+4813570,2026-01-04T12:30:00.000Z,20,Leeds United,8463,Manchester United,10260,Keeper saves,1,2
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Tackles,24,20
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Interceptions,9,14
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Blocks,1,5
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Clearances,6,23
+4813571,2026-01-04T17:30:00.000Z,20,Manchester City,8456,Chelsea,8455,Keeper saves,2,2
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Tackles,16,28
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Interceptions,7,11
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Blocks,5,2
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Clearances,35,45
+4813572,2026-01-04T15:00:00.000Z,20,Newcastle United,10261,Crystal Palace,9826,Keeper saves,1,5
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Tackles,15,17
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Interceptions,8,9
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Blocks,3,2
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Clearances,33,27
+4813573,2026-01-04T15:00:00.000Z,20,Tottenham Hotspur,8586,Sunderland,8472,Keeper saves,2,3
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Tackles,23,27
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Interceptions,9,6
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Blocks,0,0
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Clearances,34,15
+4813574,2026-01-03T15:00:00.000Z,20,Wolverhampton Wanderers,8602,West Ham United,8654,Keeper saves,0,5
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Tackles,17,24
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Interceptions,10,5
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Blocks,5,5
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Clearances,35,15
+4813575,2026-01-07T19:30:00.000Z,21,AFC Bournemouth,8678,Tottenham Hotspur,8586,Keeper saves,2,0
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Tackles,11,10
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Interceptions,7,8
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Blocks,3,4
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Clearances,15,23
+4813576,2026-01-08T20:00:00.000Z,21,Arsenal,9825,Liverpool,8650,Keeper saves,0,4
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Tackles,8,7
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Interceptions,8,10
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Blocks,4,3
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Clearances,22,26
+4813577,2026-01-07T19:30:00.000Z,21,Brentford,9937,Sunderland,8472,Keeper saves,3,3
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Tackles,16,19
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Interceptions,7,6
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Blocks,9,5
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Clearances,25,13
+4813578,2026-01-07T20:15:00.000Z,21,Burnley,8191,Manchester United,10260,Keeper saves,6,0
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Tackles,20,14
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Interceptions,4,9
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Blocks,5,4
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Clearances,31,21
+4813579,2026-01-07T19:30:00.000Z,21,Crystal Palace,9826,Aston Villa,10252,Keeper saves,4,5
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Tackles,17,16
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Interceptions,6,5
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Blocks,3,3
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Clearances,42,24
+4813580,2026-01-07T19:30:00.000Z,21,Everton,8668,Wolverhampton Wanderers,8602,Keeper saves,3,1
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Tackles,16,13
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Interceptions,9,8
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Blocks,4,7
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Clearances,28,30
+4813581,2026-01-07T19:30:00.000Z,21,Fulham,9879,Chelsea,8455,Keeper saves,4,3
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Tackles,14,22
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Interceptions,19,20
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Blocks,0,8
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Clearances,7,24
+4813582,2026-01-07T19:30:00.000Z,21,Manchester City,8456,Brighton & Hove Albion,10204,Keeper saves,2,3
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Tackles,14,17
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Interceptions,9,16
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Blocks,3,5
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Clearances,32,33
+4813583,2026-01-07T20:15:00.000Z,21,Newcastle United,10261,Leeds United,8463,Keeper saves,3,3
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Tackles,28,15
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Interceptions,7,6
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Blocks,3,5
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Clearances,33,32
+4813584,2026-01-06T20:00:00.000Z,21,West Ham United,8654,Nottingham Forest,10203,Keeper saves,3,3
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Tackles,14,17
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Interceptions,4,13
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Blocks,4,6
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Clearances,16,28
+4813585,2026-01-18T16:30:00.000Z,22,Aston Villa,10252,Everton,8668,Keeper saves,2,5
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Tackles,21,18
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Interceptions,2,17
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Blocks,5,7
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Clearances,24,31
+4813586,2026-01-19T20:00:00.000Z,22,Brighton & Hove Albion,10204,AFC Bournemouth,8678,Keeper saves,1,4
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Tackles,17,14
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Interceptions,11,8
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Blocks,5,2
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Clearances,42,16
+4813587,2026-01-17T15:00:00.000Z,22,Chelsea,8455,Brentford,9937,Keeper saves,6,0
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Tackles,10,16
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Interceptions,7,10
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Blocks,2,1
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Clearances,13,31
+4813588,2026-01-17T15:00:00.000Z,22,Leeds United,8463,Fulham,9879,Keeper saves,1,4
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Tackles,7,19
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Interceptions,8,9
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Blocks,2,15
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Clearances,13,41
+4813589,2026-01-17T15:00:00.000Z,22,Liverpool,8650,Burnley,8191,Keeper saves,1,8
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Tackles,24,13
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Interceptions,12,9
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Blocks,3,0
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Clearances,27,19
+4813590,2026-01-17T12:30:00.000Z,22,Manchester United,10260,Manchester City,8456,Keeper saves,1,5
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Tackles,12,16
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Interceptions,6,4
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Blocks,8,3
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Clearances,33,27
+4813591,2026-01-17T17:30:00.000Z,22,Nottingham Forest,10203,Arsenal,9825,Keeper saves,3,0
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Tackles,15,12
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Interceptions,11,9
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Blocks,2,1
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Clearances,35,36
+4813592,2026-01-17T15:00:00.000Z,22,Sunderland,8472,Crystal Palace,9826,Keeper saves,1,5
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Tackles,19,25
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Interceptions,7,19
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Blocks,6,4
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Clearances,15,43
+4813593,2026-01-17T15:00:00.000Z,22,Tottenham Hotspur,8586,West Ham United,8654,Keeper saves,2,5
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Tackles,11,10
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Interceptions,8,8
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Blocks,4,2
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Clearances,28,20
+4813594,2026-01-18T14:00:00.000Z,22,Wolverhampton Wanderers,8602,Newcastle United,10261,Keeper saves,2,2
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Tackles,20,12
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Interceptions,14,4
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Blocks,6,3
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Clearances,38,27
+4813595,2026-01-24T17:30:00.000Z,23,AFC Bournemouth,8678,Liverpool,8650,Keeper saves,2,2
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Tackles,11,14
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Interceptions,11,6
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Blocks,2,5
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Clearances,20,25
+4813596,2026-01-25T16:30:00.000Z,23,Arsenal,9825,Manchester United,10260,Keeper saves,0,3
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Tackles,14,18
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Interceptions,15,8
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Blocks,3,3
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Clearances,22,54
+4813597,2026-01-25T14:00:00.000Z,23,Brentford,9937,Nottingham Forest,10203,Keeper saves,0,1
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Tackles,19,26
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Interceptions,16,10
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Blocks,0,3
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Clearances,20,14
+4813598,2026-01-24T15:00:00.000Z,23,Burnley,8191,Tottenham Hotspur,8586,Keeper saves,9,2
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Tackles,17,15
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Interceptions,10,14
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Blocks,1,4
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Clearances,23,45
+4813599,2026-01-25T14:00:00.000Z,23,Crystal Palace,9826,Chelsea,8455,Keeper saves,2,5
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Tackles,20,31
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Interceptions,6,10
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Blocks,2,4
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Clearances,32,44
+4813600,2026-01-26T20:00:00.000Z,23,Everton,8668,Leeds United,8463,Keeper saves,3,2
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Tackles,11,16
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Interceptions,7,12
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Blocks,4,3
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Clearances,41,23
+4813601,2026-01-24T15:00:00.000Z,23,Fulham,9879,Brighton & Hove Albion,10204,Keeper saves,3,2
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Tackles,16,19
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Interceptions,17,10
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Blocks,5,0
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Clearances,11,21
+4813602,2026-01-24T15:00:00.000Z,23,Manchester City,8456,Wolverhampton Wanderers,8602,Keeper saves,1,2
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Tackles,24,21
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Interceptions,3,7
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Blocks,2,6
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Clearances,22,29
+4813603,2026-01-25T14:00:00.000Z,23,Newcastle United,10261,Aston Villa,10252,Keeper saves,6,4
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Tackles,25,13
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Interceptions,5,3
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Blocks,1,3
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Clearances,24,30
+4813604,2026-01-24T12:30:00.000Z,23,West Ham United,8654,Sunderland,8472,Keeper saves,1,2
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Tackles,19,7
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Interceptions,3,13
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Blocks,1,10
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Clearances,19,34
+4813605,2026-02-01T14:00:00.000Z,24,Aston Villa,10252,Brentford,9937,Keeper saves,0,5
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Tackles,20,23
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Interceptions,9,7
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Blocks,0,4
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Clearances,30,20
+4813606,2026-01-31T15:00:00.000Z,24,Brighton & Hove Albion,10204,Everton,8668,Keeper saves,3,1
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Tackles,14,15
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Interceptions,8,7
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Blocks,3,4
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Clearances,23,47
+4813607,2026-01-31T17:30:00.000Z,24,Chelsea,8455,West Ham United,8654,Keeper saves,4,3
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Tackles,16,14
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Interceptions,10,6
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Blocks,3,1
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Clearances,36,31
+4813608,2026-01-31T15:00:00.000Z,24,Leeds United,8463,Arsenal,9825,Keeper saves,4,1
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Tackles,18,13
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Interceptions,6,8
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Blocks,3,3
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Clearances,38,23
+4813609,2026-01-31T20:00:00.000Z,24,Liverpool,8650,Newcastle United,10261,Keeper saves,1,3
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Tackles,22,17
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Interceptions,10,13
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Blocks,5,3
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Clearances,30,10
+4813610,2026-02-01T14:00:00.000Z,24,Manchester United,10260,Fulham,9879,Keeper saves,4,3
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Tackles,16,14
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Interceptions,10,6
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Blocks,3,3
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Clearances,25,24
+4813611,2026-02-01T14:00:00.000Z,24,Nottingham Forest,10203,Crystal Palace,9826,Keeper saves,1,0
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Tackles,9,14
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Interceptions,9,5
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Blocks,1,2
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Clearances,25,27
+4813612,2026-02-02T20:00:00.000Z,24,Sunderland,8472,Burnley,8191,Keeper saves,0,3
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Tackles,24,23
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Interceptions,6,4
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Blocks,4,5
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Clearances,19,25
+4813613,2026-02-01T16:30:00.000Z,24,Tottenham Hotspur,8586,Manchester City,8456,Keeper saves,1,4
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Tackles,23,20
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Interceptions,3,13
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Blocks,1,3
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Clearances,19,32
+4813614,2026-01-31T15:00:00.000Z,24,Wolverhampton Wanderers,8602,AFC Bournemouth,8678,Keeper saves,2,7
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Tackles,10,18
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Interceptions,11,7
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Blocks,2,5
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Clearances,25,40
+4813615,2026-02-07T15:00:00.000Z,25,AFC Bournemouth,8678,Aston Villa,10252,Keeper saves,3,7
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Tackles,15,13
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Interceptions,12,6
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Blocks,2,4
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Clearances,22,30
+4813616,2026-02-07T15:00:00.000Z,25,Arsenal,9825,Sunderland,8472,Keeper saves,2,2
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Tackles,17,21
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Interceptions,3,10
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Blocks,0,2
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Clearances,34,33
+4813617,2026-02-08T14:00:00.000Z,25,Brighton & Hove Albion,10204,Crystal Palace,9826,Keeper saves,3,2
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Tackles,16,14
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Interceptions,2,17
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Blocks,0,8
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Clearances,23,34
+4813618,2026-02-07T15:00:00.000Z,25,Burnley,8191,West Ham United,8654,Keeper saves,2,5
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Tackles,20,15
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Interceptions,9,8
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Blocks,3,2
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Clearances,22,29
+4813619,2026-02-07T15:00:00.000Z,25,Fulham,9879,Everton,8668,Keeper saves,2,3
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Tackles,22,14
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Interceptions,5,8
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Blocks,4,5
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Clearances,36,18
+4813620,2026-02-06T20:00:00.000Z,25,Leeds United,8463,Nottingham Forest,10203,Keeper saves,5,2
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Tackles,17,15
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Interceptions,7,10
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Blocks,3,3
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Clearances,20,31
+4813621,2026-02-08T16:30:00.000Z,25,Liverpool,8650,Manchester City,8456,Keeper saves,5,3
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Tackles,18,16
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Interceptions,5,9
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Blocks,5,6
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Clearances,11,30
+4813622,2026-02-07T12:30:00.000Z,25,Manchester United,10260,Tottenham Hotspur,8586,Keeper saves,1,8
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Tackles,9,15
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Interceptions,4,3
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Blocks,3,4
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Clearances,31,22
+4813623,2026-02-07T17:30:00.000Z,25,Newcastle United,10261,Brentford,9937,Keeper saves,3,1
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Tackles,12,21
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Interceptions,8,10
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Blocks,6,4
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Clearances,21,28
+4813624,2026-02-07T15:00:00.000Z,25,Wolverhampton Wanderers,8602,Chelsea,8455,Keeper saves,3,2
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Tackles,11,16
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Interceptions,7,13
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Blocks,1,4
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Clearances,22,13
+4813625,2026-02-11T19:30:00.000Z,26,Aston Villa,10252,Brighton & Hove Albion,10204,Keeper saves,3,2
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Tackles,11,22
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Interceptions,12,4
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Blocks,3,5
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Clearances,28,37
+4813626,2026-02-12T20:00:00.000Z,26,Brentford,9937,Arsenal,9825,Keeper saves,1,2
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Tackles,14,11
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Interceptions,7,9
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Blocks,2,7
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Clearances,22,33
+4813627,2026-02-10T19:30:00.000Z,26,Chelsea,8455,Leeds United,8463,Keeper saves,0,2
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Tackles,14,16
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Interceptions,8,7
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Blocks,0,9
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Clearances,25,37
+4813628,2026-02-11T19:40:00.000Z,26,Crystal Palace,9826,Burnley,8191,Keeper saves,1,1
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Tackles,11,21
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Interceptions,8,8
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Blocks,5,5
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Clearances,20,35
+4813629,2026-02-10T19:30:00.000Z,26,Everton,8668,AFC Bournemouth,8678,Keeper saves,2,5
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Tackles,22,23
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Interceptions,7,8
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Blocks,3,5
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Clearances,16,11
+4813630,2026-02-11T19:30:00.000Z,26,Manchester City,8456,Fulham,9879,Keeper saves,3,2
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Tackles,18,20
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Interceptions,6,6
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Blocks,0,8
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Clearances,26,39
+4813631,2026-02-11T19:30:00.000Z,26,Nottingham Forest,10203,Wolverhampton Wanderers,8602,Keeper saves,3,10
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Tackles,14,15
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Interceptions,8,4
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Blocks,13,2
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Clearances,39,37
+4813632,2026-02-11T20:15:00.000Z,26,Sunderland,8472,Liverpool,8650,Keeper saves,2,2
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Tackles,16,23
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Interceptions,7,3
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Blocks,9,8
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Clearances,42,26
+4813633,2026-02-10T19:30:00.000Z,26,Tottenham Hotspur,8586,Newcastle United,10261,Keeper saves,3,1
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Tackles,15,19
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Interceptions,16,8
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Blocks,3,3
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Clearances,24,12
+4813634,2026-02-10T20:15:00.000Z,26,West Ham United,8654,Manchester United,10260,Keeper saves,2,2
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Tackles,14,22
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Interceptions,8,11
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Blocks,3,5
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Clearances,20,40
+4813635,2026-02-21T15:00:00.000Z,27,Aston Villa,10252,Leeds United,8463,Keeper saves,3,3
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Tackles,8,16
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Interceptions,10,9
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Blocks,1,0
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Clearances,21,26
+4813636,2026-02-21T15:00:00.000Z,27,Brentford,9937,Brighton & Hove Albion,10204,Keeper saves,5,4
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Tackles,13,9
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Interceptions,9,15
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Blocks,2,5
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Clearances,13,20
+4813637,2026-02-21T15:00:00.000Z,27,Chelsea,8455,Burnley,8191,Keeper saves,3,1
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Tackles,15,17
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Interceptions,7,13
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Blocks,3,3
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Clearances,31,48
+4813638,2026-02-22T14:00:00.000Z,27,Crystal Palace,9826,Wolverhampton Wanderers,8602,Keeper saves,7,2
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Tackles,18,12
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Interceptions,14,8
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Blocks,2,6
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Clearances,13,38
+4813639,2026-02-23T20:00:00.000Z,27,Everton,8668,Manchester United,10260,Keeper saves,1,4
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Tackles,21,18
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Interceptions,5,8
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Blocks,3,2
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Clearances,23,18
+4813640,2026-02-21T20:00:00.000Z,27,Manchester City,8456,Newcastle United,10261,Keeper saves,6,5
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Tackles,18,14
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Interceptions,10,9
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Blocks,4,8
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Clearances,35,27
+4813641,2026-02-22T14:00:00.000Z,27,Nottingham Forest,10203,Liverpool,8650,Keeper saves,3,2
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Tackles,12,22
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Interceptions,5,9
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Blocks,2,5
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Clearances,25,37
+4813642,2026-02-22T14:00:00.000Z,27,Sunderland,8472,Fulham,9879,Keeper saves,1,1
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Tackles,24,31
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Interceptions,15,8
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Blocks,8,1
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Clearances,42,15
+4813643,2026-02-22T16:30:00.000Z,27,Tottenham Hotspur,8586,Arsenal,9825,Keeper saves,2,4
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Tackles,21,17
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Interceptions,8,8
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Blocks,4,7
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Clearances,30,25
+4813644,2026-02-21T17:30:00.000Z,27,West Ham United,8654,AFC Bournemouth,8678,Keeper saves,5,3
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Tackles,16,26
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Interceptions,14,6
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Blocks,1,6
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Clearances,27,46
+4813645,2026-02-28T12:30:00.000Z,28,AFC Bournemouth,8678,Sunderland,8472,Keeper saves,3,4
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Tackles,17,20
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Interceptions,5,13
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Blocks,1,3
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Clearances,21,22
+4813646,2026-03-01T16:30:00.000Z,28,Arsenal,9825,Chelsea,8455,Keeper saves,4,3
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Tackles,17,9
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Interceptions,6,8
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Blocks,6,2
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Clearances,20,15
+4813647,2026-03-01T14:00:00.000Z,28,Brighton & Hove Albion,10204,Nottingham Forest,10203,Keeper saves,3,5
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Tackles,13,14
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Interceptions,4,8
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Blocks,6,2
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Clearances,39,28
+4813648,2026-02-28T15:00:00.000Z,28,Burnley,8191,Brentford,9937,Keeper saves,2,1
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Tackles,12,16
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Interceptions,10,10
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Blocks,7,4
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Clearances,34,18
+4813649,2026-03-01T14:00:00.000Z,28,Fulham,9879,Tottenham Hotspur,8586,Keeper saves,0,2
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Tackles,14,17
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Interceptions,9,0
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Blocks,4,4
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Clearances,26,39
+4813650,2026-02-28T17:30:00.000Z,28,Leeds United,8463,Manchester City,8456,Keeper saves,4,2
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Tackles,21,13
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Interceptions,6,13
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Blocks,2,7
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Clearances,22,19
+4813651,2026-02-28T15:00:00.000Z,28,Liverpool,8650,West Ham United,8654,Keeper saves,3,2
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Tackles,14,16
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Interceptions,4,6
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Blocks,2,5
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Clearances,16,29
+4813652,2026-03-01T14:00:00.000Z,28,Manchester United,10260,Crystal Palace,9826,Keeper saves,2,9
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Tackles,13,27
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Interceptions,5,9
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Blocks,1,5
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Clearances,11,41
+4813653,2026-02-28T15:00:00.000Z,28,Newcastle United,10261,Everton,8668,Keeper saves,2,4
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Tackles,16,11
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Interceptions,10,11
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Blocks,7,2
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Clearances,25,15
+4813654,2026-02-27T20:00:00.000Z,28,Wolverhampton Wanderers,8602,Aston Villa,10252,Keeper saves,4,0
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Tackles,13,14
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Interceptions,12,6
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Blocks,2,2
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Clearances,43,30
+4813655,2026-03-03T19:30:00.000Z,29,AFC Bournemouth,8678,Brentford,9937,Keeper saves,2,2
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Tackles,11,15
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Interceptions,7,9
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Blocks,4,1
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Clearances,14,15
+4813656,2026-03-04T19:30:00.000Z,29,Aston Villa,10252,Chelsea,8455,Keeper saves,4,3
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Tackles,23,16
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Interceptions,11,8
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Blocks,1,5
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Clearances,28,50
+4813657,2026-03-04T19:30:00.000Z,29,Brighton & Hove Albion,10204,Arsenal,9825,Keeper saves,1,2
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Tackles,18,17
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Interceptions,10,14
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Blocks,0,4
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Clearances,25,29
+4813658,2026-03-03T19:30:00.000Z,29,Everton,8668,Burnley,8191,Keeper saves,2,3
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Tackles,9,7
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Interceptions,3,14
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Blocks,2,4
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Clearances,21,31
+4813659,2026-03-04T19:30:00.000Z,29,Fulham,9879,West Ham United,8654,Keeper saves,3,5
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Tackles,16,16
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Interceptions,6,7
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Blocks,2,9
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Clearances,20,50
+4813660,2026-03-03T19:30:00.000Z,29,Leeds United,8463,Sunderland,8472,Keeper saves,0,4
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Tackles,10,20
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Interceptions,6,6
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Blocks,3,8
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Clearances,6,27
+4813661,2026-03-04T19:30:00.000Z,29,Manchester City,8456,Nottingham Forest,10203,Keeper saves,2,3
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Tackles,18,12
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Interceptions,9,9
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Blocks,5,1
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Clearances,30,18
+4813662,2026-03-04T20:15:00.000Z,29,Newcastle United,10261,Manchester United,10260,Keeper saves,4,3
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Tackles,17,24
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Interceptions,10,6
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Blocks,3,3
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Clearances,28,30
+4813663,2026-03-05T20:00:00.000Z,29,Tottenham Hotspur,8586,Crystal Palace,9826,Keeper saves,1,3
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Tackles,25,16
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Interceptions,9,8
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Blocks,3,0
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Clearances,35,11
+4813664,2026-03-03T20:15:00.000Z,29,Wolverhampton Wanderers,8602,Liverpool,8650,Keeper saves,5,1
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Tackles,16,15
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Interceptions,4,16
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Blocks,3,9
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Clearances,29,33
+4813665,2026-03-14T17:30:00.000Z,30,Arsenal,9825,Everton,8668,Keeper saves,3,4
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Tackles,15,8
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Interceptions,11,8
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Blocks,2,0
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Clearances,25,27
+4813666,2026-03-16T20:00:00.000Z,30,Brentford,9937,Wolverhampton Wanderers,8602,Keeper saves,2,1
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Tackles,13,20
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Interceptions,3,11
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Blocks,10,8
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Clearances,38,42
+4813667,2026-03-14T15:00:00.000Z,30,Burnley,8191,AFC Bournemouth,8678,Keeper saves,2,2
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Tackles,11,16
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Interceptions,9,7
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Blocks,1,7
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Clearances,22,29
+4813668,2026-03-14T17:30:00.000Z,30,Chelsea,8455,Newcastle United,10261,Keeper saves,4,3
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Tackles,9,15
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Interceptions,3,6
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Blocks,2,6
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Clearances,51,55
+4813669,2026-03-15T14:00:00.000Z,30,Crystal Palace,9826,Leeds United,8463,Keeper saves,3,0
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Tackles,12,20
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Interceptions,11,12
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Blocks,2,6
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Clearances,17,36
+4813670,2026-03-15T16:30:00.000Z,30,Liverpool,8650,Tottenham Hotspur,8586,Keeper saves,6,3
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Tackles,19,16
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Interceptions,12,8
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Blocks,2,4
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Clearances,22,31
+4813671,2026-03-15T14:00:00.000Z,30,Manchester United,10260,Aston Villa,10252,Keeper saves,1,3
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Tackles,8,16
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Interceptions,7,10
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Blocks,2,5
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Clearances,22,22
+4813672,2026-03-15T14:00:00.000Z,30,Nottingham Forest,10203,Fulham,9879,Keeper saves,1,2
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Tackles,7,26
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Interceptions,5,12
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Blocks,5,6
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Clearances,22,43
+4813673,2026-03-14T15:00:00.000Z,30,Sunderland,8472,Brighton & Hove Albion,10204,Keeper saves,3,3
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Tackles,25,8
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Interceptions,12,13
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Blocks,7,0
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Clearances,34,16
+4813674,2026-03-14T20:00:00.000Z,30,West Ham United,8654,Manchester City,8456,Keeper saves,5,0
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Tackles,13,16
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Interceptions,9,12
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Blocks,7,4
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Clearances,24,30
+4813675,2026-03-20T20:00:00.000Z,31,AFC Bournemouth,8678,Manchester United,10260,Keeper saves,4,3
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Tackles,18,13
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Interceptions,4,10
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Blocks,5,8
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Clearances,17,21
+4813676,2026-03-22T14:15:00.000Z,31,Aston Villa,10252,West Ham United,8654,Keeper saves,1,4
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Tackles,11,12
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Interceptions,7,12
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Blocks,3,3
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Clearances,25,30
+4813677,2026-03-21T12:45:00.000Z,31,Brighton & Hove Albion,10204,Liverpool,8650,Keeper saves,4,4
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Tackles,22,15
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Interceptions,7,7
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Blocks,2,2
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Clearances,29,22
+4813678,2026-03-21T17:30:00.000Z,31,Everton,8668,Chelsea,8455,Keeper saves,4,5
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Tackles,18,13
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Interceptions,6,7
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Blocks,3,6
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Clearances,25,24
+4813679,2026-03-21T15:00:00.000Z,31,Fulham,9879,Burnley,8191,Keeper saves,4,3
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Tackles,15,11
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Interceptions,8,7
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Blocks,1,7
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Clearances,38,47
+4813680,2026-03-21T20:00:00.000Z,31,Leeds United,8463,Brentford,9937,Keeper saves,2,4
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Tackles,13,17
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Interceptions,6,4
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Blocks,6,4
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Clearances,38,32
+4813682,2026-03-22T12:00:00.000Z,31,Newcastle United,10261,Sunderland,8472,Keeper saves,4,3
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Tackles,19,21
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Interceptions,7,9
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Blocks,1,6
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Clearances,14,40
+4813683,2026-03-22T14:15:00.000Z,31,Tottenham Hotspur,8586,Nottingham Forest,10203,Keeper saves,4,3
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Tackles,26,20
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Interceptions,8,13
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Blocks,2,0
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Clearances,18,25
+4813684,2026-02-18T20:00:00.000Z,31,Wolverhampton Wanderers,8602,Arsenal,9825,Keeper saves,2,0
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Tackles,17,20
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Interceptions,7,9
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Blocks,2,7
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Clearances,23,28
+4813685,2026-04-11T11:30:00.000Z,32,Arsenal,9825,AFC Bournemouth,8678,Keeper saves,1,2
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Tackles,15,16
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Interceptions,8,7
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Blocks,5,5
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Clearances,30,44
+4813686,2026-04-11T14:00:00.000Z,32,Brentford,9937,Everton,8668,Keeper saves,4,2
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Tackles,11,29
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Interceptions,10,18
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Blocks,5,2
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Clearances,25,26
+4813687,2026-04-11T14:00:00.000Z,32,Burnley,8191,Brighton & Hove Albion,10204,Keeper saves,3,4
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Tackles,21,20
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Interceptions,5,8
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Blocks,6,5
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Clearances,21,10
+4813688,2026-04-12T15:30:00.000Z,32,Chelsea,8455,Manchester City,8456,Keeper saves,5,3
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Tackles,21,6
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Interceptions,12,12
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Blocks,3,3
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Clearances,41,16
+4813689,2026-04-12T13:00:00.000Z,32,Crystal Palace,9826,Newcastle United,10261,Keeper saves,2,3
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Tackles,17,20
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Interceptions,7,15
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Blocks,8,6
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Clearances,26,28
+4813690,2026-04-11T16:30:00.000Z,32,Liverpool,8650,Fulham,9879,Keeper saves,4,3
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Tackles,18,12
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Interceptions,15,7
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Blocks,6,8
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Clearances,25,37
+4813691,2026-04-13T19:00:00.000Z,32,Manchester United,10260,Leeds United,8463,Keeper saves,3,6
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Tackles,15,15
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Interceptions,9,8
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Blocks,0,5
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Clearances,21,12
+4813692,2026-04-12T13:00:00.000Z,32,Nottingham Forest,10203,Aston Villa,10252,Keeper saves,5,4
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Tackles,22,10
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Interceptions,9,8
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Blocks,1,3
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Clearances,22,28
+4813693,2026-04-12T13:00:00.000Z,32,Sunderland,8472,Tottenham Hotspur,8586,Keeper saves,7,1
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Tackles,23,17
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Interceptions,5,8
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Blocks,3,4
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Clearances,21,19
+4813694,2026-04-10T19:00:00.000Z,32,West Ham United,8654,Wolverhampton Wanderers,8602,Keeper saves,4,3
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Tackles,10,14
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Interceptions,5,7
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Blocks,1,3
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Clearances,20,23
+4813695,2026-04-19T13:00:00.000Z,33,Aston Villa,10252,Sunderland,8472,Keeper saves,4,3
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Tackles,12,13
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Interceptions,3,5
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Blocks,5,2
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Clearances,15,22
+4813696,2026-04-18T11:30:00.000Z,33,Brentford,9937,Fulham,9879,Keeper saves,0,4
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Tackles,10,16
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Interceptions,10,6
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Blocks,2,13
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Clearances,14,29
+4813697,2026-04-18T19:00:00.000Z,33,Chelsea,8455,Manchester United,10260,Keeper saves,1,3
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Tackles,13,16
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Interceptions,5,6
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Blocks,3,1
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Clearances,41,30
+4813698,2026-04-20T19:00:00.000Z,33,Crystal Palace,9826,West Ham United,8654,Keeper saves,3,1
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Tackles,29,12
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Interceptions,10,10
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Blocks,5,1
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Clearances,28,25
+4813699,2026-04-19T13:00:00.000Z,33,Everton,8668,Liverpool,8650,Keeper saves,3,3
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Tackles,12,23
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Interceptions,15,4
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Blocks,4,4
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Clearances,22,35
+4813700,2026-04-18T14:00:00.000Z,33,Leeds United,8463,Wolverhampton Wanderers,8602,Keeper saves,1,3
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Tackles,12,22
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Interceptions,9,9
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Blocks,4,6
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Clearances,27,26
+4813701,2026-04-19T15:30:00.000Z,33,Manchester City,8456,Arsenal,9825,Keeper saves,1,2
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Tackles,15,25
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Interceptions,2,6
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Blocks,3,6
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Clearances,25,27
+4813702,2026-04-18T14:00:00.000Z,33,Newcastle United,10261,AFC Bournemouth,8678,Keeper saves,1,2
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Tackles,22,22
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Interceptions,5,13
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Blocks,1,2
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Clearances,17,34
+4813703,2026-04-19T13:00:00.000Z,33,Nottingham Forest,10203,Burnley,8191,Keeper saves,2,0
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Tackles,14,14
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Interceptions,11,8
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Blocks,3,3
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Clearances,32,28
+4813704,2026-04-18T16:30:00.000Z,33,Tottenham Hotspur,8586,Brighton & Hove Albion,10204,Keeper saves,1,4
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Tackles,10,22
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Interceptions,13,6
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Blocks,2,5
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Clearances,24,62
+4813705,2026-04-22T19:00:00.000Z,34,AFC Bournemouth,8678,Leeds United,8463,Keeper saves,2,5
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Tackles,15,14
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Interceptions,10,12
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Blocks,5,5
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Clearances,24,21
+4813706,2026-04-25T16:30:00.000Z,34,Arsenal,9825,Newcastle United,10261,Keeper saves,3,3
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Tackles,14,7
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Interceptions,8,8
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Blocks,4,4
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Clearances,20,25
+4813707,2026-04-21T19:00:00.000Z,34,Brighton & Hove Albion,10204,Chelsea,8455,Keeper saves,0,4
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Tackles,24,11
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Interceptions,12,13
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Blocks,9,4
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Clearances,29,17
+4813708,2026-04-22T19:00:00.000Z,34,Burnley,8191,Manchester City,8456,Keeper saves,8,1
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Tackles,18,13
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Interceptions,16,6
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Blocks,1,5
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Clearances,25,9
+4813709,2026-04-25T11:30:00.000Z,34,Fulham,9879,Aston Villa,10252,Keeper saves,1,5
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Tackles,9,13
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Interceptions,4,9
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Blocks,1,4
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Clearances,36,29
+4813710,2026-04-25T14:00:00.000Z,34,Liverpool,8650,Crystal Palace,9826,Keeper saves,5,0
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Tackles,29,9
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Interceptions,8,15
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Blocks,4,1
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Clearances,45,21
+4813711,2026-04-27T19:00:00.000Z,34,Manchester United,10260,Brentford,9937,Keeper saves,5,3
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Tackles,9,15
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Interceptions,8,7
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Blocks,2,7
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Clearances,20,53
+4813712,2026-04-24T19:00:00.000Z,34,Sunderland,8472,Nottingham Forest,10203,Keeper saves,2,4
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Tackles,22,17
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Interceptions,10,6
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Blocks,6,3
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Clearances,27,21
+4813713,2026-04-25T14:00:00.000Z,34,West Ham United,8654,Everton,8668,Keeper saves,1,1
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Tackles,32,29
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Interceptions,6,15
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Blocks,2,4
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Clearances,22,23
+4813714,2026-04-25T14:00:00.000Z,34,Wolverhampton Wanderers,8602,Tottenham Hotspur,8586,Keeper saves,1,2
